@@ -1,5 +1,0 @@
-{
-  "model": "catboost_strong",
-  "oof_auc": 0.9460984186951293,
-  "submission_file": "outputs/submission_catboost_strong.csv"
-}

@@ -1,9 +1,0 @@
-{
-  "auc": 0.9515222785241484,
-  "weights": {
-    "20260508_042924_xgb_public_recipe_diverse/oof": 1.0
-  },
-  "submission_path": "outputs/blends/20260508_045150_coordinate/blend_submission.csv",
-  "oof_path": "outputs/blends/20260508_045150_coordinate/blend_oof.npy",
-  "test_path": "outputs/blends/20260508_045150_coordinate/blend_test.npy"
-}

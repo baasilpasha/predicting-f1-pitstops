@@ -1,3 +1,0 @@
-time,name,auc,weights,oof_path,test_path,submission_path,run_dir,notes
-2026-05-08 04:52:02,20260508_045150_coordinate,0.9515222785241484,"{""20260508_042924_xgb_public_recipe_diverse/oof"": 1.0}",outputs/blends/20260508_045150_coordinate/blend_oof.npy,outputs/blends/20260508_045150_coordinate/blend_test.npy,outputs/blends/20260508_045150_coordinate/blend_submission.csv,outputs/blends/20260508_045150_coordinate,
-2026-05-08 04:52:09,20260508_045206_logistic,0.9514482399692242,stack_logistic,outputs/stacks/20260508_045206_logistic/stack_oof.npy,outputs/stacks/20260508_045206_logistic/stack_test.npy,outputs/stacks/20260508_045206_logistic/stack_submission.csv,outputs/stacks/20260508_045206_logistic,stack

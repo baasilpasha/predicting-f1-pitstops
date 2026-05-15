@@ -1,6 +1,0 @@
-{
-  "model": "cat_v2_interactions_stats",
-  "oof_auc": 0.9504211593048498,
-  "submission_file": "outputs/submission_catboost_v2.csv",
-  "n_features": 251
-}

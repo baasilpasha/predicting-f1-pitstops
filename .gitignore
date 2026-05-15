@@ -10,6 +10,11 @@ __pycache__/
 *.py[cod]
 *$py.class
 
+# Generated outputs and artifacts
+outputs/
+catboost_info/
+.pycache_check/
+
 # VS Code files
 .vscode/
 
