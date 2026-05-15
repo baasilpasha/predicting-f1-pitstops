@@ -1,0 +1,17 @@
+{
+  "experiment": {
+    "name": "lgbm_public_recipe_diverse",
+    "model": "lightgbm",
+    "feature_set": "public_recipe",
+    "seed": 42,
+    "enabled": true,
+    "params": {
+      "n_estimators": 1200,
+      "learning_rate": 0.035,
+      "num_leaves": 128,
+      "max_depth": -1,
+      "min_child_samples": 80
+    }
+  },
+  "error": "No OpenCL device found"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "exp_xgb_public_depth8_seed1234",
+  "model": "xgboost",
+  "feature_set": "public_recipe",
+  "auc": 0.9517249184767724,
+  "fold_scores": [
+    0.9521398679003795,
+    0.951566815259405,
+    0.9514748869934275
+  ],
+  "params": {
+    "n_estimators": 1100,
+    "learning_rate": 0.032,
+    "max_depth": 8,
+    "min_child_weight": 5,
+    "subsample": 0.84,
+    "colsample_bytree": 0.82,
+    "reg_lambda": 5.0,
+    "reg_alpha": 0.1
+  },
+  "rows": {
+    "train": 439140,
+    "test": 188165,
+    "original": 101371
+  }
+}

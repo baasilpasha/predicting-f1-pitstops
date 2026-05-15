@@ -1,0 +1,23 @@
+{
+  "name": "exp_xgb_public_depth8_seed5555",
+  "model": "xgboost",
+  "feature_set": "public_recipe",
+  "params": {
+    "n_estimators": 1300,
+    "learning_rate": 0.03,
+    "max_depth": 8,
+    "min_child_weight": 5,
+    "subsample": 0.86,
+    "colsample_bytree": 0.84,
+    "reg_lambda": 5.0,
+    "reg_alpha": 0.05
+  },
+  "seed": 5555,
+  "n_splits": 3,
+  "use_gpu": true,
+  "rows": {
+    "train": 439140,
+    "test": 188165,
+    "original": 101371
+  }
+}

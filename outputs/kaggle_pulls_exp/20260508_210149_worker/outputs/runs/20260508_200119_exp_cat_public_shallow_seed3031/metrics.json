@@ -1,0 +1,27 @@
+{
+  "name": "exp_cat_public_shallow_seed3031",
+  "model": "catboost",
+  "feature_set": "public_recipe",
+  "auc": 0.9516259078467594,
+  "fold_scores": [
+    0.9513962565214067,
+    0.9522041726822493,
+    0.9512914825542588
+  ],
+  "params": {
+    "iterations": 5200,
+    "learning_rate": 0.026,
+    "depth": 6,
+    "l2_leaf_reg": 10.5,
+    "random_strength": 1.1,
+    "bootstrap_type": "Bayesian",
+    "bagging_temperature": 0.65,
+    "auto_class_weights": "Balanced",
+    "od_wait": 450
+  },
+  "rows": {
+    "train": 439140,
+    "test": 188165,
+    "original": 101371
+  }
+}

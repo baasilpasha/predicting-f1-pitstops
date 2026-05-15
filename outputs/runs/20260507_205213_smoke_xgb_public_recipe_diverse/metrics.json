@@ -1,0 +1,22 @@
+{
+  "name": "smoke_xgb_public_recipe_diverse",
+  "model": "xgboost",
+  "feature_set": "public_recipe",
+  "auc": 0.9273195930624846,
+  "fold_scores": [
+    0.9224422423102844,
+    0.9333625527303688
+  ],
+  "params": {
+    "n_estimators": 30,
+    "learning_rate": 0.035,
+    "max_depth": 7,
+    "subsample": 0.85,
+    "colsample_bytree": 0.8
+  },
+  "rows": {
+    "train": 8000,
+    "test": 3000,
+    "original": 3000
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "auc": 0.9526906134582382,
+  "weights": {
+    "outputs/oof_cat_depth8_lr035": 0.0,
+    "outputs/oof_cat_depth9_lr028": 0.02,
+    "outputs/oof_cat_public_recipe_with_original": 0.8318667222158452,
+    "outputs/oof_cat_v2_interactions_stats": 0.14813327778415464,
+    "outputs/oof_lgb_fast_128": 0.0,
+    "outputs/oof_lgb_fast_64": 0.0,
+    "outputs/oof_lgb_fast_96": 0.0
+  },
+  "submission_path": "outputs/blends/20260507_205225_coordinate/blend_submission.csv",
+  "oof_path": "outputs/blends/20260507_205225_coordinate/blend_oof.npy",
+  "test_path": "outputs/blends/20260507_205225_coordinate/blend_test.npy"
+}

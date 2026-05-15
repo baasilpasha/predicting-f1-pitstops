@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "issues": [],
+  "train_rows": 439140,
+  "test_rows": 188165,
+  "original_rows": 101371,
+  "original_columns": [
+    "Driver",
+    "LapNumber",
+    "Compound",
+    "Stint",
+    "TyreLife",
+    "Position",
+    "LapTime (s)",
+    "Race",
+    "Year",
+    "LapTime_Delta",
+    "Cumulative_Degradation",
+    "PitStop",
+    "PitNextLap",
+    "RaceProgress",
+    "Position_Change"
+  ],
+  "accelerator": {
+    "nvidia_visible_devices": "all",
+    "cuda_visible_devices": "",
+    "nvidia_smi_ok": true,
+    "torch_cuda_available": true,
+    "gpu_available": true,
+    "messages": [],
+    "nvidia_smi": [
+      "Tesla P100-PCIE-16GB, 580.105.08, 16384 MiB"
+    ],
+    "torch_cuda_device_count": 1,
+    "torch_cuda_devices": [
+      "Tesla P100-PCIE-16GB"
+    ]
+  }
+}

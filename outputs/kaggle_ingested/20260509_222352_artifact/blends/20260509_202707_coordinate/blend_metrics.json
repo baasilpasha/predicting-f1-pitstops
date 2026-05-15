@@ -1,0 +1,11 @@
+{
+  "auc": 0.9530100784681992,
+  "weights": {
+    "20260509_175936_exp_cat_public_seed9090/oof": 0.3346153846153846,
+    "20260509_191208_exp_cat_public_reg_seed1111/oof": 0.275,
+    "20260509_202419_exp_xgb_public_depth8_seed5555/oof": 0.3903846153846152
+  },
+  "submission_path": "outputs/blends/20260509_202707_coordinate/blend_submission.csv",
+  "oof_path": "outputs/blends/20260509_202707_coordinate/blend_oof.npy",
+  "test_path": "outputs/blends/20260509_202707_coordinate/blend_test.npy"
+}

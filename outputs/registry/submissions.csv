@@ -1,0 +1,3 @@
+time,name,source,auc,submission_path,confirmed,notes
+2026-05-15 11:28:54,20260508_114941_logistic,outputs/stacks/20260508_114941_logistic/stack_submission.csv,0.95309,outputs/stacks/20260508_114941_logistic/stack_submission.csv,True,human confirmed
+2026-05-15 11:28:59,stack_submission.csv,outputs/stacks/20260508_114941_logistic/stack_submission.csv,,outputs/stacks/20260508_114941_logistic/stack_submission.csv,True,human confirmed

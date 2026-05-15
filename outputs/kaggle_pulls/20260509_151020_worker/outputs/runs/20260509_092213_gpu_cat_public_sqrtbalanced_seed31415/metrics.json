@@ -1,0 +1,27 @@
+{
+  "name": "gpu_cat_public_sqrtbalanced_seed31415",
+  "model": "catboost",
+  "feature_set": "public_recipe",
+  "auc": 0.952205456247065,
+  "fold_scores": [
+    0.9524680888733287,
+    0.9518814864786553,
+    0.9522760311322815
+  ],
+  "params": {
+    "iterations": 6200,
+    "learning_rate": 0.02,
+    "depth": 8,
+    "l2_leaf_reg": 9.0,
+    "random_strength": 0.75,
+    "bootstrap_type": "Bayesian",
+    "bagging_temperature": 0.5,
+    "auto_class_weights": "SqrtBalanced",
+    "od_wait": 500
+  },
+  "rows": {
+    "train": 439140,
+    "test": 188165,
+    "original": 101371
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "experiment": {
+    "name": "cb_public_recipe_seed_42",
+    "model": "catboost",
+    "feature_set": "public_recipe",
+    "seed": 42,
+    "enabled": true,
+    "params": {
+      "iterations": 8140,
+      "learning_rate": 0.018,
+      "depth": 8,
+      "l2_leaf_reg": 8.5,
+      "random_strength": 0.65,
+      "bootstrap_type": "Bayesian",
+      "bagging_temperature": 0.45,
+      "auto_class_weights": "Balanced"
+    }
+  },
+  "error": "catboost/cuda/cuda_lib/cuda_base.h:265: CUDA error 35: CUDA driver version is insufficient for CUDA runtime version"
+}

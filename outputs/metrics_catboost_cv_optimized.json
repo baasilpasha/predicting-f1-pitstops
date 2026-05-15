@@ -1,0 +1,9 @@
+{
+  "scores": {
+    "cat_depth8_lr035": 0.9486393686211088,
+    "cat_depth9_lr028": 0.9488686889453097
+  },
+  "best_model": "cat_depth9_lr028",
+  "best_auc": 0.9488686889453097,
+  "submission_file": "outputs/submission_catboost_cv_optimized.csv"
+}

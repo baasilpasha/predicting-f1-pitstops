@@ -1,0 +1,13 @@
+{
+  "id": "baasilatron/f1-pit-stop-campaign-worker-exp",
+  "title": "F1 Pit Stop Campaign Worker Exp",
+  "code_file": "run_campaign.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": ["aadigupta1601/f1-strategy-dataset-pit-stop-prediction"],
+  "competition_sources": ["playground-series-s6e5"],
+  "kernel_sources": []
+}

@@ -1,0 +1,27 @@
+{
+  "name": "exp_cat_public_seed9090",
+  "model": "catboost",
+  "feature_set": "public_recipe",
+  "auc": 0.9521224054423852,
+  "fold_scores": [
+    0.9518162630173064,
+    0.9524414973847029,
+    0.9521172540376923
+  ],
+  "params": {
+    "iterations": 5600,
+    "learning_rate": 0.021,
+    "depth": 8,
+    "l2_leaf_reg": 8.5,
+    "random_strength": 0.65,
+    "bootstrap_type": "Bayesian",
+    "bagging_temperature": 0.45,
+    "auto_class_weights": "Balanced",
+    "od_wait": 450
+  },
+  "rows": {
+    "train": 439140,
+    "test": 188165,
+    "original": 101371
+  }
+}

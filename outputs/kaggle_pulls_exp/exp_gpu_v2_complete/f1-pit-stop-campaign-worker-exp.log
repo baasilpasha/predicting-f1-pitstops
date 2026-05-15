@@ -1,0 +1,249 @@
+[{"stream_name":"stderr","time":7.017706475,"data":"/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:435: UserWarning: \n"}
+,{"stream_name":"stderr","time":7.017863398,"data":"    Found GPU0 Tesla P100-PCIE-16GB which is of cuda capability 6.0.\n"}
+,{"stream_name":"stderr","time":7.01787155,"data":"    Minimum and Maximum cuda capability supported by this version of PyTorch is\n"}
+,{"stream_name":"stderr","time":7.0178768,"data":"    (7.0) - (12.0)\n"}
+,{"stream_name":"stderr","time":7.017881631,"data":"    \n"}
+,{"stream_name":"stderr","time":7.017886044,"data":"  queued_call()\n"}
+,{"stream_name":"stderr","time":7.017889459,"data":"/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:435: UserWarning: \n"}
+,{"stream_name":"stderr","time":7.017893964,"data":"    Please install PyTorch with a following CUDA\n"}
+,{"stream_name":"stderr","time":7.01789861,"data":"    configurations:  12.6 following instructions at\n"}
+,{"stream_name":"stderr","time":7.01790883,"data":"    https://pytorch.org/get-started/locally/\n"}
+,{"stream_name":"stderr","time":7.017913162,"data":"    \n"}
+,{"stream_name":"stderr","time":7.017917008,"data":"  queued_call()\n"}
+,{"stream_name":"stderr","time":7.017925592,"data":"/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:435: UserWarning: \n"}
+,{"stream_name":"stderr","time":7.017929836,"data":"Tesla P100-PCIE-16GB with CUDA capability sm_60 is not compatible with the current PyTorch installation.\n"}
+,{"stream_name":"stderr","time":7.01793393,"data":"The current PyTorch install supports CUDA capabilities sm_70 sm_75 sm_80 sm_86 sm_90 sm_100 sm_120.\n"}
+,{"stream_name":"stderr","time":7.017938168,"data":"If you want to use the Tesla P100-PCIE-16GB GPU with PyTorch, please check the instructions at https://pytorch.org/get-started/locally/\n"}
+,{"stream_name":"stderr","time":7.01794246,"data":"\n"}
+,{"stream_name":"stderr","time":7.01794632,"data":"  queued_call()\n"}
+,{"stream_name":"stdout","time":7.019462956,"data":"=== GPU PROBE ===\n"}
+,{"stream_name":"stdout","time":7.019506026,"data":"{\n"}
+,{"stream_name":"stdout","time":7.019511735,"data":"  \"nvidia_smi\": [\n"}
+,{"stream_name":"stdout","time":7.019516712,"data":"    \"Tesla P100-PCIE-16GB, 580.105.08, 16384 MiB\"\n"}
+,{"stream_name":"stdout","time":7.019521456,"data":"  ],\n"}
+,{"stream_name":"stdout","time":7.019525682,"data":"  \"gpu_found\": true,\n"}
+,{"stream_name":"stdout","time":7.019530068,"data":"  \"torch_cuda\": true,\n"}
+,{"stream_name":"stdout","time":7.019534779,"data":"  \"torch_devices\": [\n"}
+,{"stream_name":"stdout","time":7.019538778,"data":"    \"Tesla P100-PCIE-16GB\"\n"}
+,{"stream_name":"stdout","time":7.019542784,"data":"  ],\n"}
+,{"stream_name":"stdout","time":7.01954643,"data":"  \"gpu_available\": true\n"}
+,{"stream_name":"stdout","time":7.019550242,"data":"}\n"}
+,{"stream_name":"stdout","time":7.019553972,"data":"GPU AVAILABLE: YES - will use GPU acceleration\n"}
+,{"stream_name":"stdout","time":7.019558008,"data":"=================\n"}
+,{"stream_name":"stdout","time":7.023984963,"data":"+ /usr/bin/python3 /kaggle/working/campaign_project/campaign.py --config /kaggle/working/campaign_project/campaign_config.yaml audit\n"}
+,{"stream_name":"stderr","time":14.535397571,"data":"/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:435: UserWarning: \n"}
+,{"stream_name":"stderr","time":14.535445962,"data":"    Found GPU0 Tesla P100-PCIE-16GB which is of cuda capability 6.0.\n"}
+,{"stream_name":"stderr","time":14.535450733,"data":"    Minimum and Maximum cuda capability supported by this version of PyTorch is\n"}
+,{"stream_name":"stderr","time":14.535494986,"data":"    (7.0) - (12.0)\n"}
+,{"stream_name":"stderr","time":14.535500124,"data":"    \n"}
+,{"stream_name":"stderr","time":14.535503966,"data":"  queued_call()\n"}
+,{"stream_name":"stderr","time":14.535508338,"data":"/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:435: UserWarning: \n"}
+,{"stream_name":"stderr","time":14.535512696,"data":"    Please install PyTorch with a following CUDA\n"}
+,{"stream_name":"stderr","time":14.535516577,"data":"    configurations:  12.6 following instructions at\n"}
+,{"stream_name":"stderr","time":14.535520557,"data":"    https://pytorch.org/get-started/locally/\n"}
+,{"stream_name":"stderr","time":14.535526357,"data":"    \n"}
+,{"stream_name":"stderr","time":14.535533746,"data":"  queued_call()\n"}
+,{"stream_name":"stderr","time":14.535760041,"data":"/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:435: UserWarning: \n"}
+,{"stream_name":"stderr","time":14.535768135,"data":"Tesla P100-PCIE-16GB with CUDA capability sm_60 is not compatible with the current PyTorch installation.\n"}
+,{"stream_name":"stderr","time":14.535772929,"data":"The current PyTorch install supports CUDA capabilities sm_70 sm_75 sm_80 sm_86 sm_90 sm_100 sm_120.\n"}
+,{"stream_name":"stderr","time":14.535777144,"data":"If you want to use the Tesla P100-PCIE-16GB GPU with PyTorch, please check the instructions at https://pytorch.org/get-started/locally/\n"}
+,{"stream_name":"stderr","time":14.535781315,"data":"\n"}
+,{"stream_name":"stderr","time":14.535785079,"data":"  queued_call()\n"}
+,{"stream_name":"stdout","time":14.541919936,"data":"{\n"}
+,{"stream_name":"stdout","time":14.541999447,"data":"  \"ok\": true,\n"}
+,{"stream_name":"stdout","time":14.542008034,"data":"  \"issues\": [],\n"}
+,{"stream_name":"stdout","time":14.542012165,"data":"  \"train_rows\": 439140,\n"}
+,{"stream_name":"stdout","time":14.542016181,"data":"  \"test_rows\": 188165,\n"}
+,{"stream_name":"stdout","time":14.542020023,"data":"  \"original_rows\": 101371,\n"}
+,{"stream_name":"stdout","time":14.5420239,"data":"  \"original_columns\": [\n"}
+,{"stream_name":"stdout","time":14.542027984,"data":"    \"Driver\",\n"}
+,{"stream_name":"stdout","time":14.542034015,"data":"    \"LapNumber\",\n"}
+,{"stream_name":"stdout","time":14.542041363,"data":"    \"Compound\",\n"}
+,{"stream_name":"stdout","time":14.542043804,"data":"    \"Stint\",\n"}
+,{"stream_name":"stdout","time":14.54204617,"data":"    \"TyreLife\",\n"}
+,{"stream_name":"stdout","time":14.542048535,"data":"    \"Position\",\n"}
+,{"stream_name":"stdout","time":14.542051039,"data":"    \"LapTime (s)\",\n"}
+,{"stream_name":"stdout","time":14.542053436,"data":"    \"Race\",\n"}
+,{"stream_name":"stdout","time":14.542055797,"data":"    \"Year\",\n"}
+,{"stream_name":"stdout","time":14.542058185,"data":"    \"LapTime_Delta\",\n"}
+,{"stream_name":"stdout","time":14.542060707,"data":"    \"Cumulative_Degradation\",\n"}
+,{"stream_name":"stdout","time":14.542063138,"data":"    \"PitStop\",\n"}
+,{"stream_name":"stdout","time":14.542066204,"data":"    \"PitNextLap\",\n"}
+,{"stream_name":"stdout","time":14.542088616000001,"data":"    \"RaceProgress\",\n"}
+,{"stream_name":"stdout","time":14.542093757,"data":"    \"Position_Change\"\n"}
+,{"stream_name":"stdout","time":14.542098497,"data":"  ],\n"}
+,{"stream_name":"stdout","time":14.54210286,"data":"  \"accelerator\": {\n"}
+,{"stream_name":"stdout","time":14.542107399,"data":"    \"nvidia_visible_devices\": \"all\",\n"}
+,{"stream_name":"stdout","time":14.542111493,"data":"    \"cuda_visible_devices\": \"\",\n"}
+,{"stream_name":"stdout","time":14.542129818,"data":"    \"nvidia_smi_ok\": true,\n"}
+,{"stream_name":"stdout","time":14.542133852,"data":"    \"torch_cuda_available\": true,\n"}
+,{"stream_name":"stdout","time":14.542137652,"data":"    \"gpu_available\": true,\n"}
+,{"stream_name":"stdout","time":14.542141411,"data":"    \"messages\": [],\n"}
+,{"stream_name":"stdout","time":14.542145214,"data":"    \"nvidia_smi\": [\n"}
+,{"stream_name":"stdout","time":14.542148997,"data":"      \"Tesla P100-PCIE-16GB, 580.105.08, 16384 MiB\"\n"}
+,{"stream_name":"stdout","time":14.54215319,"data":"    ],\n"}
+,{"stream_name":"stdout","time":14.542162283,"data":"    \"torch_cuda_device_count\": 1,\n"}
+,{"stream_name":"stdout","time":14.542165464,"data":"    \"torch_cuda_devices\": [\n"}
+,{"stream_name":"stdout","time":14.542167911,"data":"      \"Tesla P100-PCIE-16GB\"\n"}
+,{"stream_name":"stdout","time":14.542170953,"data":"    ]\n"}
+,{"stream_name":"stdout","time":14.542191857,"data":"  }\n"}
+,{"stream_name":"stdout","time":14.54219687,"data":"}\n"}
+,{"stream_name":"stdout","time":16.820733959000002,"data":"+ /usr/bin/python3 /kaggle/working/campaign_project/campaign.py --config /kaggle/working/campaign_project/campaign_config.yaml run\n"}
+,{"stream_name":"stderr","time":89.956335575,"data":"/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:435: UserWarning: \n"}
+,{"stream_name":"stderr","time":89.956391059,"data":"    Found GPU0 Tesla P100-PCIE-16GB which is of cuda capability 6.0.\n"}
+,{"stream_name":"stderr","time":89.956398692,"data":"    Minimum and Maximum cuda capability supported by this version of PyTorch is\n"}
+,{"stream_name":"stderr","time":89.956404554,"data":"    (7.0) - (12.0)\n"}
+,{"stream_name":"stderr","time":89.956409538,"data":"    \n"}
+,{"stream_name":"stderr","time":89.956414475,"data":"  queued_call()\n"}
+,{"stream_name":"stderr","time":89.956419202,"data":"/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:435: UserWarning: \n"}
+,{"stream_name":"stderr","time":89.956424248,"data":"    Please install PyTorch with a following CUDA\n"}
+,{"stream_name":"stderr","time":89.956429139,"data":"    configurations:  12.6 following instructions at\n"}
+,{"stream_name":"stderr","time":89.956434304,"data":"    https://pytorch.org/get-started/locally/\n"}
+,{"stream_name":"stderr","time":89.956439028,"data":"    \n"}
+,{"stream_name":"stderr","time":89.956444092,"data":"  queued_call()\n"}
+,{"stream_name":"stderr","time":89.956749935,"data":"/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:435: UserWarning: \n"}
+,{"stream_name":"stderr","time":89.95678747,"data":"Tesla P100-PCIE-16GB with CUDA capability sm_60 is not compatible with the current PyTorch installation.\n"}
+,{"stream_name":"stderr","time":89.956795218,"data":"The current PyTorch install supports CUDA capabilities sm_70 sm_75 sm_80 sm_86 sm_90 sm_100 sm_120.\n"}
+,{"stream_name":"stderr","time":89.956801095,"data":"If you want to use the Tesla P100-PCIE-16GB GPU with PyTorch, please check the instructions at https://pytorch.org/get-started/locally/\n"}
+,{"stream_name":"stderr","time":89.956806977,"data":"\n"}
+,{"stream_name":"stderr","time":89.956812112,"data":"  queued_call()\n"}
+,{"stream_name":"stdout","time":89.957645642,"data":"GPU probe passed: {'nvidia_visible_devices': 'all', 'cuda_visible_devices': '', 'nvidia_smi_ok': True, 'torch_cuda_available': True, 'gpu_available': True, 'messages': [], 'nvidia_smi': ['Tesla P100-PCIE-16GB, 580.105.08, 16384 MiB'], 'torch_cuda_device_count': 1, 'torch_cuda_devices': ['Tesla P100-PCIE-16GB']}\n"}
+,{"stream_name":"stderr","time":127.914474031,"data":"/usr/local/lib/python3.12/dist-packages/xgboost/core.py:751: UserWarning: [18:28:42] WARNING: /__w/xgboost/xgboost/src/common/error_msg.cc:62: Falling back to prediction using DMatrix due to mismatched devices. This might lead to higher memory usage and slower performance. XGBoost is running on: cuda:0, while the input data is on: cpu.\n"}
+,{"stream_name":"stderr","time":127.914541004,"data":"Potential solutions:\n"}
+,{"stream_name":"stderr","time":127.914545754,"data":"- Use a data structure that matches the device ordinal in the booster.\n"}
+,{"stream_name":"stderr","time":127.914548794,"data":"- Set the device for booster before call to inplace_predict.\n"}
+,{"stream_name":"stderr","time":127.914551419,"data":"\n"}
+,{"stream_name":"stderr","time":127.914553809,"data":"This warning will only be shown once.\n"}
+,{"stream_name":"stderr","time":127.914556499,"data":"\n"}
+,{"stream_name":"stderr","time":127.914559039,"data":"  return func(**kwargs)\n"}
+,{"stream_name":"stdout","time":130.703786951,"data":"xgb fold 1 AUC: 0.950589\n"}
+,{"stream_name":"stdout","time":163.417309383,"data":"xgb fold 2 AUC: 0.952691\n"}
+,{"stream_name":"stdout","time":196.145035319,"data":"xgb fold 3 AUC: 0.951661\n"}
+,{"stream_name":"stderr","time":196.706853639,"data":"/kaggle/working/campaign_project/src/registry.py:34: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.\n"}
+,{"stream_name":"stderr","time":196.706903836,"data":"  df = pd.concat([df, pd.DataFrame([{c: row.get(c, \"\") for c in columns}])], ignore_index=True)\n"}
+,{"stream_name":"stdout","time":255.846573211,"data":"{\n"}
+,{"stream_name":"stdout","time":255.846645554,"data":"  \"name\": \"exp_xgb_public_baseline_seed909\",\n"}
+,{"stream_name":"stdout","time":255.846655456,"data":"  \"model\": \"xgboost\",\n"}
+,{"stream_name":"stdout","time":255.846662521,"data":"  \"feature_set\": \"public_recipe\",\n"}
+,{"stream_name":"stdout","time":255.846669441,"data":"  \"auc\": 0.9516425321795158,\n"}
+,{"stream_name":"stdout","time":255.846676884,"data":"  \"fold_scores\": [\n"}
+,{"stream_name":"stdout","time":255.846684788,"data":"    0.9505887180805727,\n"}
+,{"stream_name":"stdout","time":255.846690552,"data":"    0.9526910187833658,\n"}
+,{"stream_name":"stdout","time":255.846695806,"data":"    0.9516605031442918\n"}
+,{"stream_name":"stdout","time":255.846701134,"data":"  ],\n"}
+,{"stream_name":"stdout","time":255.846708123,"data":"  \"params\": {\n"}
+,{"stream_name":"stdout","time":255.846715296,"data":"    \"n_estimators\": 1300,\n"}
+,{"stream_name":"stdout","time":255.846722775,"data":"    \"learning_rate\": 0.033,\n"}
+,{"stream_name":"stdout","time":255.846730206,"data":"    \"max_depth\": 7,\n"}
+,{"stream_name":"stdout","time":255.84673819,"data":"    \"min_child_weight\": 4,\n"}
+,{"stream_name":"stdout","time":255.846746161,"data":"    \"subsample\": 0.86,\n"}
+,{"stream_name":"stdout","time":255.846753353,"data":"    \"colsample_bytree\": 0.8,\n"}
+,{"stream_name":"stdout","time":255.846760611,"data":"    \"reg_lambda\": 4.0,\n"}
+,{"stream_name":"stdout","time":255.846767951,"data":"    \"reg_alpha\": 0.05\n"}
+,{"stream_name":"stdout","time":255.846775362,"data":"  },\n"}
+,{"stream_name":"stdout","time":255.846782733,"data":"  \"rows\": {\n"}
+,{"stream_name":"stdout","time":255.846790476,"data":"    \"train\": 439140,\n"}
+,{"stream_name":"stdout","time":255.846798021,"data":"    \"test\": 188165,\n"}
+,{"stream_name":"stdout","time":255.846825498,"data":"    \"original\": 101371\n"}
+,{"stream_name":"stdout","time":255.846830803,"data":"  }\n"}
+,{"stream_name":"stdout","time":255.846835988,"data":"}\n"}
+,{"stream_name":"stdout","time":255.846841991,"data":"GPU probe passed: {'nvidia_visible_devices': 'all', 'cuda_visible_devices': '', 'nvidia_smi_ok': True, 'torch_cuda_available': True, 'gpu_available': True, 'messages': [], 'nvidia_smi': ['Tesla P100-PCIE-16GB, 580.105.08, 16384 MiB'], 'torch_cuda_device_count': 1, 'torch_cuda_devices': ['Tesla P100-PCIE-16GB']}\n"}
+,{"stream_name":"stdout","time":297.187016424,"data":"xgb fold 1 AUC: 0.952140\n"}
+,{"stream_name":"stdout","time":330.149049129,"data":"xgb fold 2 AUC: 0.951567\n"}
+,{"stream_name":"stdout","time":363.432392878,"data":"xgb fold 3 AUC: 0.951475\n"}
+,{"stream_name":"stdout","time":433.827300108,"data":"{\n"}
+,{"stream_name":"stdout","time":433.82737515,"data":"  \"name\": \"exp_xgb_public_depth8_seed1234\",\n"}
+,{"stream_name":"stdout","time":433.82738282,"data":"  \"model\": \"xgboost\",\n"}
+,{"stream_name":"stdout","time":433.827388298,"data":"  \"feature_set\": \"public_recipe\",\n"}
+,{"stream_name":"stdout","time":433.827393894,"data":"  \"auc\": 0.9517249184767724,\n"}
+,{"stream_name":"stdout","time":433.827399064,"data":"  \"fold_scores\": [\n"}
+,{"stream_name":"stdout","time":433.827404196,"data":"    0.9521398679003795,\n"}
+,{"stream_name":"stdout","time":433.827409275,"data":"    0.951566815259405,\n"}
+,{"stream_name":"stdout","time":433.827414404,"data":"    0.9514748869934275\n"}
+,{"stream_name":"stdout","time":433.827422571,"data":"  ],\n"}
+,{"stream_name":"stdout","time":433.827426019,"data":"  \"params\": {\n"}
+,{"stream_name":"stdout","time":433.827429357,"data":"    \"n_estimators\": 1100,\n"}
+,{"stream_name":"stdout","time":433.827432745,"data":"    \"learning_rate\": 0.032,\n"}
+,{"stream_name":"stdout","time":433.827446678,"data":"    \"max_depth\": 8,\n"}
+,{"stream_name":"stdout","time":433.827453243,"data":"    \"min_child_weight\": 5,\n"}
+,{"stream_name":"stdout","time":433.827459442,"data":"    \"subsample\": 0.84,\n"}
+,{"stream_name":"stdout","time":433.827465647,"data":"    \"colsample_bytree\": 0.82,\n"}
+,{"stream_name":"stdout","time":433.827471019,"data":"    \"reg_lambda\": 5.0,\n"}
+,{"stream_name":"stdout","time":433.827475972,"data":"    \"reg_alpha\": 0.1\n"}
+,{"stream_name":"stdout","time":433.827480969,"data":"  },\n"}
+,{"stream_name":"stdout","time":433.827485912,"data":"  \"rows\": {\n"}
+,{"stream_name":"stdout","time":433.827490912,"data":"    \"train\": 439140,\n"}
+,{"stream_name":"stdout","time":433.827495966,"data":"    \"test\": 188165,\n"}
+,{"stream_name":"stdout","time":433.827500849,"data":"    \"original\": 101371\n"}
+,{"stream_name":"stdout","time":433.827505812,"data":"  }\n"}
+,{"stream_name":"stdout","time":433.827510603,"data":"}\n"}
+,{"stream_name":"stdout","time":433.827515915,"data":"GPU probe passed: {'nvidia_visible_devices': 'all', 'cuda_visible_devices': '', 'nvidia_smi_ok': True, 'torch_cuda_available': True, 'gpu_available': True, 'messages': [], 'nvidia_smi': ['Tesla P100-PCIE-16GB, 580.105.08, 16384 MiB'], 'torch_cuda_device_count': 1, 'torch_cuda_devices': ['Tesla P100-PCIE-16GB']}\n"}
+,{"stream_name":"stdout","time":473.346896986,"data":"xgb fold 1 AUC: 0.949698\n"}
+,{"stream_name":"stdout","time":503.142254026,"data":"xgb fold 2 AUC: 0.950472\n"}
+,{"stream_name":"stdout","time":533.000948557,"data":"xgb fold 3 AUC: 0.950593\n"}
+,{"stream_name":"stdout","time":592.685440975,"data":"{\n"}
+,{"stream_name":"stdout","time":592.685496105,"data":"  \"name\": \"exp_xgb_combined_depth6_seed2026\",\n"}
+,{"stream_name":"stdout","time":592.685513714,"data":"  \"model\": \"xgboost\",\n"}
+,{"stream_name":"stdout","time":592.685517031,"data":"  \"feature_set\": \"combined\",\n"}
+,{"stream_name":"stdout","time":592.685519658,"data":"  \"auc\": 0.950248837157728,\n"}
+,{"stream_name":"stdout","time":592.685522207,"data":"  \"fold_scores\": [\n"}
+,{"stream_name":"stdout","time":592.685524757,"data":"    0.9496981945537858,\n"}
+,{"stream_name":"stdout","time":592.685527153,"data":"    0.9504719078750173,\n"}
+,{"stream_name":"stdout","time":592.685529513,"data":"    0.9505930568829691\n"}
+,{"stream_name":"stdout","time":592.685531975,"data":"  ],\n"}
+,{"stream_name":"stdout","time":592.685534401,"data":"  \"params\": {\n"}
+,{"stream_name":"stdout","time":592.685537013,"data":"    \"n_estimators\": 1000,\n"}
+,{"stream_name":"stdout","time":592.685539514,"data":"    \"learning_rate\": 0.036,\n"}
+,{"stream_name":"stdout","time":592.685542011,"data":"    \"max_depth\": 6,\n"}
+,{"stream_name":"stdout","time":592.685544418,"data":"    \"min_child_weight\": 5,\n"}
+,{"stream_name":"stdout","time":592.685546935,"data":"    \"subsample\": 0.84,\n"}
+,{"stream_name":"stdout","time":592.68554938,"data":"    \"colsample_bytree\": 0.78,\n"}
+,{"stream_name":"stdout","time":592.685551957,"data":"    \"reg_lambda\": 6.0,\n"}
+,{"stream_name":"stdout","time":592.685554571,"data":"    \"reg_alpha\": 0.1\n"}
+,{"stream_name":"stdout","time":592.685556994,"data":"  },\n"}
+,{"stream_name":"stdout","time":592.685559323,"data":"  \"rows\": {\n"}
+,{"stream_name":"stdout","time":592.685561697,"data":"    \"train\": 439140,\n"}
+,{"stream_name":"stdout","time":592.685564151,"data":"    \"test\": 188165,\n"}
+,{"stream_name":"stdout","time":592.685566557,"data":"    \"original\": 101371\n"}
+,{"stream_name":"stdout","time":592.685569037,"data":"  }\n"}
+,{"stream_name":"stdout","time":592.685571382,"data":"}\n"}
+,{"stream_name":"stdout","time":592.685574096,"data":"GPU probe passed: {'nvidia_visible_devices': 'all', 'cuda_visible_devices': '', 'nvidia_smi_ok': True, 'torch_cuda_available': True, 'gpu_available': True, 'messages': [], 'nvidia_smi': ['Tesla P100-PCIE-16GB, 580.105.08, 16384 MiB'], 'torch_cuda_device_count': 1, 'torch_cuda_devices': ['Tesla P100-PCIE-16GB']}\n"}
+,{"stream_name":"stderr","time":607.697430996,"data":"[LightGBM] [Fatal] bin size 10624 cannot run on GPU\n"}
+,{"stream_name":"stdout","time":607.707093991,"data":"Experiment failed but campaign continues: exp_lgbm_public_gpu_maxbin63_seed1618 -\u003e bin size 10624 cannot run on GPU\n"}
+,{"stream_name":"stdout","time":608.540700719,"data":"Completed with 1 failed experiments.\n"}
+,{"stream_name":"stdout","time":611.452548196,"data":"+ /usr/bin/python3 /kaggle/working/campaign_project/campaign.py --config /kaggle/working/campaign_project/campaign_config.yaml blend\n"}
+,{"stream_name":"stderr","time":715.529682862,"data":"/kaggle/working/campaign_project/src/registry.py:34: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.\n"}
+,{"stream_name":"stderr","time":715.529756038,"data":"  df = pd.concat([df, pd.DataFrame([{c: row.get(c, \"\") for c in columns}])], ignore_index=True)\n"}
+,{"stream_name":"stdout","time":715.537637219,"data":"{\n"}
+,{"stream_name":"stdout","time":715.537671231,"data":"  \"auc\": 0.9521183820573433,\n"}
+,{"stream_name":"stdout","time":715.537677617,"data":"  \"weights\": {\n"}
+,{"stream_name":"stdout","time":715.537718303,"data":"    \"20260508_182700_exp_xgb_public_baseline_seed909/oof\": 0.45,\n"}
+,{"stream_name":"stdout","time":715.537722134,"data":"    \"20260508_182950_exp_xgb_public_depth8_seed1234/oof\": 0.5062856238125396,\n"}
+,{"stream_name":"stdout","time":715.537724885,"data":"    \"20260508_183239_exp_xgb_combined_depth6_seed2026/oof\": 0.04371437618746042\n"}
+,{"stream_name":"stdout","time":715.537727527,"data":"  },\n"}
+,{"stream_name":"stdout","time":715.537734117,"data":"  \"submission_path\": \"outputs/blends/20260508_183648_coordinate/blend_submission.csv\",\n"}
+,{"stream_name":"stdout","time":715.537737168,"data":"  \"oof_path\": \"outputs/blends/20260508_183648_coordinate/blend_oof.npy\",\n"}
+,{"stream_name":"stdout","time":715.537739873,"data":"  \"test_path\": \"outputs/blends/20260508_183648_coordinate/blend_test.npy\"\n"}
+,{"stream_name":"stdout","time":715.537742539,"data":"}\n"}
+,{"stream_name":"stdout","time":715.789682945,"data":"+ /usr/bin/python3 /kaggle/working/campaign_project/campaign.py --config /kaggle/working/campaign_project/campaign_config.yaml stack\n"}
+,{"stream_name":"stdout","time":720.973273977,"data":"{\n"}
+,{"stream_name":"stdout","time":720.973317879,"data":"  \"auc\": 0.9519113468232582,\n"}
+,{"stream_name":"stdout","time":720.973323472,"data":"  \"features\": [\n"}
+,{"stream_name":"stdout","time":720.973327797,"data":"    \"20260508_182700_exp_xgb_public_baseline_seed909/oof\",\n"}
+,{"stream_name":"stdout","time":720.973331813,"data":"    \"20260508_182950_exp_xgb_public_depth8_seed1234/oof\",\n"}
+,{"stream_name":"stdout","time":720.973336456,"data":"    \"20260508_183239_exp_xgb_combined_depth6_seed2026/oof\"\n"}
+,{"stream_name":"stdout","time":720.973340769,"data":"  ],\n"}
+,{"stream_name":"stdout","time":720.97334495,"data":"  \"oof_path\": \"outputs/stacks/20260508_183832_logistic/stack_oof.npy\",\n"}
+,{"stream_name":"stdout","time":720.973350173,"data":"  \"test_path\": \"outputs/stacks/20260508_183832_logistic/stack_test.npy\",\n"}
+,{"stream_name":"stdout","time":720.973354582,"data":"  \"submission_path\": \"outputs/stacks/20260508_183832_logistic/stack_submission.csv\"\n"}
+,{"stream_name":"stdout","time":720.973359175,"data":"}\n"}
+,{"stream_name":"stdout","time":721.23356063,"data":"+ /usr/bin/python3 /kaggle/working/campaign_project/campaign.py --config /kaggle/working/campaign_project/campaign_config.yaml report\n"}
+,{"stream_name":"stdout","time":722.710843318,"data":"Wrote outputs/reports/latest_report.md and outputs/latest_report.md\n"}
+,{"stream_name":"stdout","time":728.231989725,"data":"Wrote /kaggle/working/artifacts.zip\n"}
+,{"stream_name":"stderr","time":730.879138829,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":730.879175886,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":731.151630504,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":731.151658752,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":731.922940785,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":732.83252201,"data":"[NbConvertApp] Writing 321625 bytes to __results__.html\n"}
+]

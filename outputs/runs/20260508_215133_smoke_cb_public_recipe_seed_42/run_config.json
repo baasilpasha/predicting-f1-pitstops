@@ -1,0 +1,45 @@
+{
+  "experiment": {
+    "name": "cb_public_recipe_seed_42",
+    "model": "catboost",
+    "feature_set": "public_recipe",
+    "seed": 42,
+    "enabled": true,
+    "params": {
+      "iterations": 8140,
+      "learning_rate": 0.018,
+      "depth": 8,
+      "l2_leaf_reg": 8.5,
+      "random_strength": 0.65,
+      "bootstrap_type": "Bayesian",
+      "bagging_temperature": 0.45,
+      "auto_class_weights": "Balanced"
+    }
+  },
+  "project": {
+    "competition": "playground-series-s6e5",
+    "target": "PitNextLap",
+    "id_col": "id",
+    "metric": "roc_auc",
+    "seed": 42
+  },
+  "training": {
+    "device": "local",
+    "use_gpu": false,
+    "require_gpu": false,
+    "allow_cpu_fallback": true,
+    "include_original": true,
+    "save_feature_list": true,
+    "seeds": [
+      42,
+      777
+    ]
+  },
+  "validation": {
+    "n_splits": 3,
+    "strategy": "stratified_kfold",
+    "shuffle": true
+  },
+  "smoke": true,
+  "config_path": "campaign_config.yaml"
+}

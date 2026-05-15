@@ -1,0 +1,157 @@
+project:
+  competition: playground-series-s6e5
+  target: PitNextLap
+  id_col: id
+  metric: roc_auc
+  seed: 42
+
+paths:
+  data_dir: playground-series-s6e5
+  train_csv: playground-series-s6e5/train.csv
+  test_csv: playground-series-s6e5/test.csv
+  sample_submission_csv: playground-series-s6e5/sample_submission.csv
+  original_csv: data/raw/f1_strategy_dataset_v4.csv
+  outputs_dir: outputs
+  registry_dir: outputs/registry
+  reports_dir: outputs/reports
+
+audit:
+  forbidden_columns:
+    - Normalized_TyreLife
+  expected_train_rows: 439140
+  expected_test_rows: 188165
+  require_original_if_available: false
+
+validation:
+  n_splits: 3
+  strategy: stratified_kfold
+  shuffle: true
+
+smoke:
+  enabled: true
+  train_rows: 8000
+  test_rows: 3000
+  original_rows: 3000
+  n_splits: 2
+  iterations:
+    catboost: 30
+    lightgbm: 30
+    xgboost: 30
+
+training:
+  device: local
+  use_gpu: false
+  include_original: true
+  save_feature_list: true
+  seeds: [42, 777]
+
+experiments:
+  - name: cb_public_recipe_seed_42
+    model: catboost
+    feature_set: public_recipe
+    seed: 42
+    enabled: true
+    params:
+      iterations: 8140
+      learning_rate: 0.018
+      depth: 8
+      l2_leaf_reg: 8.5
+      random_strength: 0.65
+      bootstrap_type: Bayesian
+      bagging_temperature: 0.45
+      auto_class_weights: Balanced
+  - name: cb_public_recipe_seed_777
+    model: catboost
+    feature_set: public_recipe
+    seed: 777
+    enabled: true
+    params:
+      iterations: 8140
+      learning_rate: 0.018
+      depth: 8
+      l2_leaf_reg: 8.5
+      random_strength: 0.65
+      bootstrap_type: Bayesian
+      bagging_temperature: 0.45
+      auto_class_weights: Balanced
+  - name: cb_sequence_v2_seed_42
+    model: catboost
+    feature_set: sequence_v2
+    seed: 42
+    enabled: true
+    params:
+      iterations: 3600
+      learning_rate: 0.026
+      depth: 9
+      l2_leaf_reg: 11.0
+      bootstrap_type: Bernoulli
+      subsample: 0.84
+  - name: cb_combined_seed_42
+    model: catboost
+    feature_set: combined
+    seed: 42
+    enabled: true
+    params:
+      iterations: 5000
+      learning_rate: 0.02
+      depth: 8
+      l2_leaf_reg: 9.0
+      auto_class_weights: Balanced
+  - name: lgbm_public_recipe_diverse
+    model: lightgbm
+    feature_set: public_recipe
+    seed: 42
+    enabled: true
+    params:
+      n_estimators: 1200
+      learning_rate: 0.035
+      num_leaves: 128
+      max_depth: -1
+      min_child_samples: 80
+  - name: xgb_public_recipe_diverse
+    model: xgboost
+    feature_set: public_recipe
+    seed: 42
+    enabled: true
+    params:
+      n_estimators: 1200
+      learning_rate: 0.035
+      max_depth: 7
+      subsample: 0.85
+      colsample_bytree: 0.8
+
+blend:
+  method: coordinate
+  min_auc_to_register: 0.0
+  include_patterns:
+    - outputs/**/oof*.npy
+    - outputs/oof_*.npy
+
+stack:
+  enabled: true
+  model: logistic
+  n_splits: 5
+
+kaggle:
+  username: baasilatron
+  kernel_slug: f1-pitstop-campaign-worker
+  title: F1 Pit Stop Campaign Worker
+  id: baasilatron/f1-pitstop-campaign-worker
+  code_file: run_campaign.py
+  language: python
+  kernel_type: script
+  is_private: true
+  enable_gpu: true
+  enable_internet: true
+
+automation:
+  target_auc: 0.96
+  preferred_auc: 0.97
+  max_rounds: 10
+  patience_rounds: 3
+  poll_seconds: 300
+  kaggle_bin: .venv/bin/kaggle
+  pull_root: outputs/kaggle_pulls
+  ingest_root: outputs/kaggle_ingested
+  require_smoke_before_push: true
+  auto_submit: false

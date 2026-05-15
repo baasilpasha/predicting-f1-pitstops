@@ -1,0 +1,27 @@
+{
+  "name": "smoke_cb_public_recipe_seed_42",
+  "model": "catboost",
+  "feature_set": "public_recipe",
+  "auc": 0.9207393089543603,
+  "fold_scores": [
+    0.9184681931067763,
+    0.9250690816208058
+  ],
+  "params": {
+    "iterations": 30,
+    "learning_rate": 0.018,
+    "depth": 8,
+    "l2_leaf_reg": 8.5,
+    "random_strength": 0.65,
+    "bootstrap_type": "Bayesian",
+    "bagging_temperature": 0.45,
+    "auto_class_weights": "Balanced",
+    "verbose": false,
+    "od_wait": 10
+  },
+  "rows": {
+    "train": 8000,
+    "test": 3000,
+    "original": 3000
+  }
+}

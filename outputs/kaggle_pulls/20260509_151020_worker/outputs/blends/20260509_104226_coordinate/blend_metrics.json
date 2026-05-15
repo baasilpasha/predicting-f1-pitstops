@@ -1,0 +1,12 @@
+{
+  "auc": 0.9528521977184818,
+  "weights": {
+    "20260509_045637_gpu_cat_public_long_seed8888/oof": 0.32280170879316483,
+    "20260509_092213_gpu_cat_public_sqrtbalanced_seed31415/oof": 0.25,
+    "20260509_080029_gpu_cat_public_depth9_seed42424/oof": 0.20071644713421147,
+    "20260509_064127_gpu_cat_public_no_weights_seed9999/oof": 0.2264818440726237
+  },
+  "submission_path": "outputs/blends/20260509_104226_coordinate/blend_submission.csv",
+  "oof_path": "outputs/blends/20260509_104226_coordinate/blend_oof.npy",
+  "test_path": "outputs/blends/20260509_104226_coordinate/blend_test.npy"
+}

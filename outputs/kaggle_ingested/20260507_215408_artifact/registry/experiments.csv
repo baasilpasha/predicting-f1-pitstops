@@ -1,0 +1,7 @@
+time,name,model,feature_set,auc,oof_path,test_path,submission_path,run_dir,notes
+2026-05-08 04:25:10,cb_public_recipe_seed_42,catboost,public_recipe,,,,,outputs/runs/20260508_042510_FAILED_cb_public_recipe_seed_42,FAILED: catboost/cuda/cuda_lib/cuda_base.h:265: CUDA error 35: CUDA driver version is insufficient for CUDA runtime version
+2026-05-08 04:26:26,cb_public_recipe_seed_777,catboost,public_recipe,,,,,outputs/runs/20260508_042626_FAILED_cb_public_recipe_seed_777,FAILED: catboost/cuda/cuda_lib/cuda_manager.cpp:201: Condition violated: `State == nullptr'
+2026-05-08 04:26:38,cb_sequence_v2_seed_42,catboost,sequence_v2,,,,,outputs/runs/20260508_042638_FAILED_cb_sequence_v2_seed_42,FAILED: catboost/cuda/cuda_lib/cuda_manager.cpp:201: Condition violated: `State == nullptr'
+2026-05-08 04:28:03,cb_combined_seed_42,catboost,combined,,,,,outputs/runs/20260508_042803_FAILED_cb_combined_seed_42,FAILED: catboost/cuda/cuda_lib/cuda_manager.cpp:201: Condition violated: `State == nullptr'
+2026-05-08 04:29:23,lgbm_public_recipe_diverse,lightgbm,public_recipe,,,,,outputs/runs/20260508_042923_FAILED_lgbm_public_recipe_diverse,FAILED: No OpenCL device found
+2026-05-08 04:51:45,xgb_public_recipe_diverse,xgboost,public_recipe,0.9515222785241484,outputs/runs/20260508_042924_xgb_public_recipe_diverse/oof.npy,outputs/runs/20260508_042924_xgb_public_recipe_diverse/test.npy,outputs/runs/20260508_042924_xgb_public_recipe_diverse/submission.csv,outputs/runs/20260508_042924_xgb_public_recipe_diverse,

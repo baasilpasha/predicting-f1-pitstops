@@ -1,0 +1,50 @@
+[{"stream_name":"stdout","time":1.2294366349999999,"data":"+ /usr/bin/python3 /kaggle/working/campaign_project/campaign.py --config /kaggle/working/campaign_project/campaign_config.yaml audit\n"}
+,{"stream_name":"stderr","time":6.06799746,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":6.068050879,"data":"  File \"/kaggle/working/campaign_project/campaign.py\", line 459, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":6.068058457,"data":"    sys.exit(main())\n"}
+,{"stream_name":"stderr","time":6.068063821,"data":"             ^^^^^^\n"}
+,{"stream_name":"stderr","time":6.068068722,"data":"  File \"/kaggle/working/campaign_project/campaign.py\", line 444, in main\n"}
+,{"stream_name":"stderr","time":6.068168996,"data":"    return {\n"}
+,{"stream_name":"stderr","time":6.068196493,"data":"           ^\n"}
+,{"stream_name":"stderr","time":6.068203986,"data":"  File \"/kaggle/working/campaign_project/campaign.py\", line 63, in cmd_audit\n"}
+,{"stream_name":"stderr","time":6.068299506,"data":"    train, test, _, original = data_for_mode(cfg, smoke=False)\n"}
+,{"stream_name":"stderr","time":6.068307432,"data":"                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":6.068312701,"data":"  File \"/kaggle/working/campaign_project/campaign.py\", line 55, in data_for_mode\n"}
+,{"stream_name":"stderr","time":6.068429264,"data":"    train, test, sample = load_competition_data(cfg)\n"}
+,{"stream_name":"stderr","time":6.068501935,"data":"                          ^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":6.068513119,"data":"  File \"/kaggle/working/campaign_project/src/io.py\", line 32, in load_competition_data\n"}
+,{"stream_name":"stderr","time":6.068901666,"data":"    train = pd.read_csv(paths[\"train_csv\"], nrows=n_train)\n"}
+,{"stream_name":"stderr","time":6.068927186,"data":"            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":6.068934278,"data":"  File \"/usr/local/lib/python3.12/dist-packages/pandas/io/parsers/readers.py\", line 1026, in read_csv\n"}
+,{"stream_name":"stderr","time":6.071271108,"data":"    return _read(filepath_or_buffer, kwds)\n"}
+,{"stream_name":"stderr","time":6.071301114,"data":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":6.071308098,"data":"  File \"/usr/local/lib/python3.12/dist-packages/pandas/io/parsers/readers.py\", line 620, in _read\n"}
+,{"stream_name":"stderr","time":6.071786827,"data":"    parser = TextFileReader(filepath_or_buffer, **kwds)\n"}
+,{"stream_name":"stderr","time":6.071818282,"data":"             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":6.071822312,"data":"  File \"/usr/local/lib/python3.12/dist-packages/pandas/io/parsers/readers.py\", line 1620, in __init__\n"}
+,{"stream_name":"stderr","time":6.072214422,"data":"    self._engine = self._make_engine(f, self.engine)\n"}
+,{"stream_name":"stderr","time":6.072234738,"data":"                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":6.072241738,"data":"  File \"/usr/local/lib/python3.12/dist-packages/pandas/io/parsers/readers.py\", line 1880, in _make_engine\n"}
+,{"stream_name":"stderr","time":6.072781055,"data":"    self.handles = get_handle(\n"}
+,{"stream_name":"stderr","time":6.072798449,"data":"                   ^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":6.072804429,"data":"  File \"/usr/local/lib/python3.12/dist-packages/pandas/io/common.py\", line 873, in get_handle\n"}
+,{"stream_name":"stderr","time":6.075005471,"data":"    handle = open(\n"}
+,{"stream_name":"stderr","time":6.075034368,"data":"             ^^^^^\n"}
+,{"stream_name":"stderr","time":6.075060873,"data":"FileNotFoundError: [Errno 2] No such file or directory: '/kaggle/input/playground-series-s6e5/train.csv'\n"}
+,{"stream_name":"stderr","time":6.393992941,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":6.394032512,"data":"  File \"/kaggle/src/script.py\", line 46, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":6.394142547,"data":"    main()\n"}
+,{"stream_name":"stderr","time":6.394149915,"data":"  File \"/kaggle/src/script.py\", line 31, in main\n"}
+,{"stream_name":"stderr","time":6.3943604050000005,"data":"    run([sys.executable, str(campaign), \"--config\", str(cfg), \"audit\"], cwd=work)\n"}
+,{"stream_name":"stderr","time":6.394394877,"data":"  File \"/kaggle/src/script.py\", line 17, in run\n"}
+,{"stream_name":"stderr","time":6.394549412,"data":"    subprocess.run(cmd, cwd=str(cwd), check=True)\n"}
+,{"stream_name":"stderr","time":6.394576708,"data":"  File \"/usr/lib/python3.12/subprocess.py\", line 571, in run\n"}
+,{"stream_name":"stderr","time":6.39718225,"data":"    raise CalledProcessError(retcode, process.args,\n"}
+,{"stream_name":"stderr","time":6.397214183,"data":"subprocess.CalledProcessError: Command '['/usr/bin/python3', '/kaggle/working/campaign_project/campaign.py', '--config', '/kaggle/working/campaign_project/campaign_config.yaml', 'audit']' returned non-zero exit status 1.\n"}
+,{"stream_name":"stderr","time":9.269283328,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":9.269323371,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":9.650291103,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":9.650327159,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":11.762618849999999,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":13.580798255,"data":"[NbConvertApp] Writing 311915 bytes to __results__.html\n"}
+]

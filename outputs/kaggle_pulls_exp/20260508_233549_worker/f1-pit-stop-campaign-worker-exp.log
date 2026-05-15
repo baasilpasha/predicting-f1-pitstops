@@ -1,0 +1,433 @@
+[{"stream_name":"stderr","time":6.062205548,"data":"/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:435: UserWarning: \n"}
+,{"stream_name":"stderr","time":6.062773059,"data":"    Found GPU0 Tesla P100-PCIE-16GB which is of cuda capability 6.0.\n"}
+,{"stream_name":"stderr","time":6.062777845,"data":"    Minimum and Maximum cuda capability supported by this version of PyTorch is\n"}
+,{"stream_name":"stderr","time":6.062780436,"data":"    (7.0) - (12.0)\n"}
+,{"stream_name":"stderr","time":6.062782777,"data":"    \n"}
+,{"stream_name":"stderr","time":6.062785266,"data":"  queued_call()\n"}
+,{"stream_name":"stderr","time":6.062787549,"data":"/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:435: UserWarning: \n"}
+,{"stream_name":"stderr","time":6.062790041,"data":"    Please install PyTorch with a following CUDA\n"}
+,{"stream_name":"stderr","time":6.062792343,"data":"    configurations:  12.6 following instructions at\n"}
+,{"stream_name":"stderr","time":6.062794616,"data":"    https://pytorch.org/get-started/locally/\n"}
+,{"stream_name":"stderr","time":6.062796926,"data":"    \n"}
+,{"stream_name":"stderr","time":6.062799238,"data":"  queued_call()\n"}
+,{"stream_name":"stderr","time":6.062805658,"data":"/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:435: UserWarning: \n"}
+,{"stream_name":"stderr","time":6.062808244,"data":"Tesla P100-PCIE-16GB with CUDA capability sm_60 is not compatible with the current PyTorch installation.\n"}
+,{"stream_name":"stderr","time":6.062810676,"data":"The current PyTorch install supports CUDA capabilities sm_70 sm_75 sm_80 sm_86 sm_90 sm_100 sm_120.\n"}
+,{"stream_name":"stderr","time":6.062813104,"data":"If you want to use the Tesla P100-PCIE-16GB GPU with PyTorch, please check the instructions at https://pytorch.org/get-started/locally/\n"}
+,{"stream_name":"stderr","time":6.062815571,"data":"\n"}
+,{"stream_name":"stderr","time":6.062817836,"data":"  queued_call()\n"}
+,{"stream_name":"stdout","time":6.06362363,"data":"=== GPU PROBE ===\n"}
+,{"stream_name":"stdout","time":6.06365889,"data":"{\n"}
+,{"stream_name":"stdout","time":6.063663602,"data":"  \"nvidia_smi\": [\n"}
+,{"stream_name":"stdout","time":6.063667575,"data":"    \"Tesla P100-PCIE-16GB, 580.105.08, 16384 MiB\"\n"}
+,{"stream_name":"stdout","time":6.063671152,"data":"  ],\n"}
+,{"stream_name":"stdout","time":6.063674547,"data":"  \"gpu_found\": true,\n"}
+,{"stream_name":"stdout","time":6.0636782,"data":"  \"torch_cuda\": true,\n"}
+,{"stream_name":"stdout","time":6.063681852,"data":"  \"torch_devices\": [\n"}
+,{"stream_name":"stdout","time":6.063685433,"data":"    \"Tesla P100-PCIE-16GB\"\n"}
+,{"stream_name":"stdout","time":6.063689432,"data":"  ],\n"}
+,{"stream_name":"stdout","time":6.063693115,"data":"  \"gpu_available\": true\n"}
+,{"stream_name":"stdout","time":6.063697027,"data":"}\n"}
+,{"stream_name":"stdout","time":6.063700593,"data":"GPU AVAILABLE: YES - will use GPU acceleration\n"}
+,{"stream_name":"stdout","time":6.063704476,"data":"=================\n"}
+,{"stream_name":"stdout","time":6.067584716,"data":"+ /usr/bin/python3 /kaggle/working/campaign_project/campaign.py --config /kaggle/working/campaign_project/campaign_config.yaml audit\n"}
+,{"stream_name":"stderr","time":12.020936771,"data":"/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:435: UserWarning: \n"}
+,{"stream_name":"stderr","time":12.020981768,"data":"    Found GPU0 Tesla P100-PCIE-16GB which is of cuda capability 6.0.\n"}
+,{"stream_name":"stderr","time":12.020988478,"data":"    Minimum and Maximum cuda capability supported by this version of PyTorch is\n"}
+,{"stream_name":"stderr","time":12.021010781,"data":"    (7.0) - (12.0)\n"}
+,{"stream_name":"stderr","time":12.021015548,"data":"    \n"}
+,{"stream_name":"stderr","time":12.021020027,"data":"  queued_call()\n"}
+,{"stream_name":"stderr","time":12.021024322,"data":"/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:435: UserWarning: \n"}
+,{"stream_name":"stderr","time":12.021028372,"data":"    Please install PyTorch with a following CUDA\n"}
+,{"stream_name":"stderr","time":12.021032295,"data":"    configurations:  12.6 following instructions at\n"}
+,{"stream_name":"stderr","time":12.021036197,"data":"    https://pytorch.org/get-started/locally/\n"}
+,{"stream_name":"stderr","time":12.021040163,"data":"    \n"}
+,{"stream_name":"stderr","time":12.02104405,"data":"  queued_call()\n"}
+,{"stream_name":"stderr","time":12.021259427,"data":"/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:435: UserWarning: \n"}
+,{"stream_name":"stderr","time":12.021267168,"data":"Tesla P100-PCIE-16GB with CUDA capability sm_60 is not compatible with the current PyTorch installation.\n"}
+,{"stream_name":"stderr","time":12.021271184,"data":"The current PyTorch install supports CUDA capabilities sm_70 sm_75 sm_80 sm_86 sm_90 sm_100 sm_120.\n"}
+,{"stream_name":"stderr","time":12.021275146,"data":"If you want to use the Tesla P100-PCIE-16GB GPU with PyTorch, please check the instructions at https://pytorch.org/get-started/locally/\n"}
+,{"stream_name":"stderr","time":12.021279196,"data":"\n"}
+,{"stream_name":"stderr","time":12.021282791,"data":"  queued_call()\n"}
+,{"stream_name":"stdout","time":12.026744936,"data":"{\n"}
+,{"stream_name":"stdout","time":12.02676335,"data":"  \"ok\": true,\n"}
+,{"stream_name":"stdout","time":12.026777148,"data":"  \"issues\": [],\n"}
+,{"stream_name":"stdout","time":12.026781674,"data":"  \"train_rows\": 439140,\n"}
+,{"stream_name":"stdout","time":12.026786281,"data":"  \"test_rows\": 188165,\n"}
+,{"stream_name":"stdout","time":12.026790217,"data":"  \"original_rows\": 101371,\n"}
+,{"stream_name":"stdout","time":12.026802033,"data":"  \"original_columns\": [\n"}
+,{"stream_name":"stdout","time":12.026805714,"data":"    \"Driver\",\n"}
+,{"stream_name":"stdout","time":12.026809848,"data":"    \"LapNumber\",\n"}
+,{"stream_name":"stdout","time":12.026813768,"data":"    \"Compound\",\n"}
+,{"stream_name":"stdout","time":12.026817982,"data":"    \"Stint\",\n"}
+,{"stream_name":"stdout","time":12.026821392,"data":"    \"TyreLife\",\n"}
+,{"stream_name":"stdout","time":12.026825397,"data":"    \"Position\",\n"}
+,{"stream_name":"stdout","time":12.026829296,"data":"    \"LapTime (s)\",\n"}
+,{"stream_name":"stdout","time":12.026833225,"data":"    \"Race\",\n"}
+,{"stream_name":"stdout","time":12.026836759,"data":"    \"Year\",\n"}
+,{"stream_name":"stdout","time":12.026840046,"data":"    \"LapTime_Delta\",\n"}
+,{"stream_name":"stdout","time":12.02684514,"data":"    \"Cumulative_Degradation\",\n"}
+,{"stream_name":"stdout","time":12.026852236,"data":"    \"PitStop\",\n"}
+,{"stream_name":"stdout","time":12.026854742,"data":"    \"PitNextLap\",\n"}
+,{"stream_name":"stdout","time":12.026857095,"data":"    \"RaceProgress\",\n"}
+,{"stream_name":"stdout","time":12.026859365,"data":"    \"Position_Change\"\n"}
+,{"stream_name":"stdout","time":12.026861666,"data":"  ],\n"}
+,{"stream_name":"stdout","time":12.026863901,"data":"  \"accelerator\": {\n"}
+,{"stream_name":"stdout","time":12.02686634,"data":"    \"nvidia_visible_devices\": \"all\",\n"}
+,{"stream_name":"stdout","time":12.026868754,"data":"    \"cuda_visible_devices\": \"\",\n"}
+,{"stream_name":"stdout","time":12.026878535,"data":"    \"nvidia_smi_ok\": true,\n"}
+,{"stream_name":"stdout","time":12.026880971,"data":"    \"torch_cuda_available\": true,\n"}
+,{"stream_name":"stdout","time":12.026883411,"data":"    \"gpu_available\": true,\n"}
+,{"stream_name":"stdout","time":12.026885668,"data":"    \"messages\": [],\n"}
+,{"stream_name":"stdout","time":12.026888013,"data":"    \"nvidia_smi\": [\n"}
+,{"stream_name":"stdout","time":12.026890394,"data":"      \"Tesla P100-PCIE-16GB, 580.105.08, 16384 MiB\"\n"}
+,{"stream_name":"stdout","time":12.026893048,"data":"    ],\n"}
+,{"stream_name":"stdout","time":12.026896423,"data":"    \"torch_cuda_device_count\": 1,\n"}
+,{"stream_name":"stdout","time":12.026914258,"data":"    \"torch_cuda_devices\": [\n"}
+,{"stream_name":"stdout","time":12.026918328,"data":"      \"Tesla P100-PCIE-16GB\"\n"}
+,{"stream_name":"stdout","time":12.02692233,"data":"    ]\n"}
+,{"stream_name":"stdout","time":12.026925926,"data":"  }\n"}
+,{"stream_name":"stdout","time":12.026929676,"data":"}\n"}
+,{"stream_name":"stdout","time":13.912982065,"data":"+ /usr/bin/python3 /kaggle/working/campaign_project/campaign.py --config /kaggle/working/campaign_project/campaign_config.yaml run\n"}
+,{"stream_name":"stderr","time":77.31741222,"data":"/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:435: UserWarning: \n"}
+,{"stream_name":"stderr","time":77.31745834,"data":"    Found GPU0 Tesla P100-PCIE-16GB which is of cuda capability 6.0.\n"}
+,{"stream_name":"stderr","time":77.317465374,"data":"    Minimum and Maximum cuda capability supported by this version of PyTorch is\n"}
+,{"stream_name":"stderr","time":77.317470436,"data":"    (7.0) - (12.0)\n"}
+,{"stream_name":"stderr","time":77.317475169,"data":"    \n"}
+,{"stream_name":"stderr","time":77.317479567,"data":"  queued_call()\n"}
+,{"stream_name":"stderr","time":77.317484419,"data":"/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:435: UserWarning: \n"}
+,{"stream_name":"stderr","time":77.317488843,"data":"    Please install PyTorch with a following CUDA\n"}
+,{"stream_name":"stderr","time":77.317493092,"data":"    configurations:  12.6 following instructions at\n"}
+,{"stream_name":"stderr","time":77.31749754,"data":"    https://pytorch.org/get-started/locally/\n"}
+,{"stream_name":"stderr","time":77.317501893,"data":"    \n"}
+,{"stream_name":"stderr","time":77.317506159,"data":"  queued_call()\n"}
+,{"stream_name":"stderr","time":77.317732575,"data":"/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:435: UserWarning: \n"}
+,{"stream_name":"stderr","time":77.317747742,"data":"Tesla P100-PCIE-16GB with CUDA capability sm_60 is not compatible with the current PyTorch installation.\n"}
+,{"stream_name":"stderr","time":77.31775343,"data":"The current PyTorch install supports CUDA capabilities sm_70 sm_75 sm_80 sm_86 sm_90 sm_100 sm_120.\n"}
+,{"stream_name":"stderr","time":77.31775869,"data":"If you want to use the Tesla P100-PCIE-16GB GPU with PyTorch, please check the instructions at https://pytorch.org/get-started/locally/\n"}
+,{"stream_name":"stderr","time":77.31776411,"data":"\n"}
+,{"stream_name":"stderr","time":77.317769068,"data":"  queued_call()\n"}
+,{"stream_name":"stdout","time":77.318385073,"data":"GPU probe passed: {'nvidia_visible_devices': 'all', 'cuda_visible_devices': '', 'nvidia_smi_ok': True, 'torch_cuda_available': True, 'gpu_available': True, 'messages': [], 'nvidia_smi': ['Tesla P100-PCIE-16GB, 580.105.08, 16384 MiB'], 'torch_cuda_device_count': 1, 'torch_cuda_devices': ['Tesla P100-PCIE-16GB']}\n"}
+,{"stream_name":"stderr","time":88.290459096,"data":"Default metric period is 5 because AUC is/are not implemented for GPU\n"}
+,{"stream_name":"stdout","time":1457.209887121,"data":"0:\ttest: 0.9252561\tbest: 0.9252561 (0)\ttotal: 12.4s\tremaining: 17h 56m 47s\n"}
+,{"stream_name":"stdout","time":1457.20995841,"data":"200:\ttest: 0.9437946\tbest: 0.9437946 (200)\ttotal: 58.1s\tremaining: 24m 4s\n"}
+,{"stream_name":"stdout","time":1457.209963109,"data":"400:\ttest: 0.9469627\tbest: 0.9469627 (400)\ttotal: 1m 44s\tremaining: 20m 53s\n"}
+,{"stream_name":"stdout","time":1457.209966724,"data":"600:\ttest: 0.9483126\tbest: 0.9483126 (600)\ttotal: 2m 31s\tremaining: 19m 16s\n"}
+,{"stream_name":"stdout","time":1457.209970467,"data":"800:\ttest: 0.9491097\tbest: 0.9491097 (800)\ttotal: 3m 20s\tremaining: 18m 23s\n"}
+,{"stream_name":"stdout","time":1457.209973949,"data":"1000:\ttest: 0.9496188\tbest: 0.9496188 (1000)\ttotal: 4m 11s\tremaining: 17m 32s\n"}
+,{"stream_name":"stdout","time":1457.209977304,"data":"1200:\ttest: 0.9499758\tbest: 0.9499758 (1200)\ttotal: 5m\tremaining: 16m 41s\n"}
+,{"stream_name":"stdout","time":1457.209980661,"data":"1400:\ttest: 0.9502268\tbest: 0.9502268 (1400)\ttotal: 5m 49s\tremaining: 15m 48s\n"}
+,{"stream_name":"stdout","time":1457.20998389,"data":"1600:\ttest: 0.9504234\tbest: 0.9504234 (1600)\ttotal: 6m 38s\tremaining: 14m 56s\n"}
+,{"stream_name":"stdout","time":1457.20998824,"data":"1800:\ttest: 0.9505922\tbest: 0.9505922 (1800)\ttotal: 7m 27s\tremaining: 14m 4s\n"}
+,{"stream_name":"stdout","time":1457.209992504,"data":"2000:\ttest: 0.9507627\tbest: 0.9507627 (2000)\ttotal: 8m 16s\tremaining: 13m 14s\n"}
+,{"stream_name":"stdout","time":1457.209995794,"data":"2200:\ttest: 0.9508817\tbest: 0.9508817 (2200)\ttotal: 9m 6s\tremaining: 12m 24s\n"}
+,{"stream_name":"stdout","time":1457.209999106,"data":"2400:\ttest: 0.9510004\tbest: 0.9510004 (2400)\ttotal: 9m 54s\tremaining: 11m 33s\n"}
+,{"stream_name":"stdout","time":1457.21000233,"data":"2600:\ttest: 0.9510951\tbest: 0.9510951 (2600)\ttotal: 10m 44s\tremaining: 10m 44s\n"}
+,{"stream_name":"stdout","time":1457.210005535,"data":"2800:\ttest: 0.9511654\tbest: 0.9511654 (2800)\ttotal: 11m 33s\tremaining: 9m 53s\n"}
+,{"stream_name":"stdout","time":1457.210008824,"data":"3000:\ttest: 0.9512161\tbest: 0.9512164 (2993)\ttotal: 12m 22s\tremaining: 9m 4s\n"}
+,{"stream_name":"stdout","time":1457.210012066,"data":"3200:\ttest: 0.9512731\tbest: 0.9512731 (3200)\ttotal: 13m 12s\tremaining: 8m 14s\n"}
+,{"stream_name":"stdout","time":1457.210015278,"data":"3400:\ttest: 0.9513282\tbest: 0.9513282 (3400)\ttotal: 14m 1s\tremaining: 7m 25s\n"}
+,{"stream_name":"stdout","time":1457.210018614,"data":"3600:\ttest: 0.9513921\tbest: 0.9513921 (3600)\ttotal: 14m 50s\tremaining: 6m 35s\n"}
+,{"stream_name":"stdout","time":1457.210021885,"data":"3800:\ttest: 0.9514479\tbest: 0.9514479 (3795)\ttotal: 15m 40s\tremaining: 5m 46s\n"}
+,{"stream_name":"stdout","time":1457.210025177,"data":"4000:\ttest: 0.9514760\tbest: 0.9514773 (3992)\ttotal: 16m 30s\tremaining: 4m 56s\n"}
+,{"stream_name":"stdout","time":1457.210028489,"data":"4200:\ttest: 0.9515046\tbest: 0.9515046 (4200)\ttotal: 17m 20s\tremaining: 4m 7s\n"}
+,{"stream_name":"stdout","time":1457.210031705,"data":"4400:\ttest: 0.9515383\tbest: 0.9515400 (4391)\ttotal: 18m 10s\tremaining: 3m 17s\n"}
+,{"stream_name":"stdout","time":1457.210034899,"data":"4600:\ttest: 0.9515496\tbest: 0.9515499 (4509)\ttotal: 19m\tremaining: 2m 28s\n"}
+,{"stream_name":"stdout","time":1457.210052885,"data":"4800:\ttest: 0.9515874\tbest: 0.9515874 (4800)\ttotal: 19m 49s\tremaining: 1m 38s\n"}
+,{"stream_name":"stdout","time":1457.210055589,"data":"5000:\ttest: 0.9516031\tbest: 0.9516031 (5000)\ttotal: 20m 39s\tremaining: 49.3s\n"}
+,{"stream_name":"stdout","time":1457.210059167,"data":"5199:\ttest: 0.9516250\tbest: 0.9516264 (5195)\ttotal: 21m 29s\tremaining: 0us\n"}
+,{"stream_name":"stdout","time":1457.210061642,"data":"bestTest = 0.95162642\n"}
+,{"stream_name":"stdout","time":1457.210064059,"data":"bestIteration = 5195\n"}
+,{"stream_name":"stdout","time":1457.210066541,"data":"Shrink model to first 5196 iterations.\n"}
+,{"stream_name":"stdout","time":1457.210068869,"data":"catboost fold 1 AUC: 0.951626\n"}
+,{"stream_name":"stderr","time":1468.644036839,"data":"Default metric period is 5 because AUC is/are not implemented for GPU\n"}
+,{"stream_name":"stdout","time":2791.894115547,"data":"0:\ttest: 0.9273584\tbest: 0.9273584 (0)\ttotal: 297ms\tremaining: 25m 42s\n"}
+,{"stream_name":"stdout","time":2791.894166082,"data":"200:\ttest: 0.9451659\tbest: 0.9451659 (200)\ttotal: 46s\tremaining: 19m 2s\n"}
+,{"stream_name":"stdout","time":2791.894172578,"data":"400:\ttest: 0.9480401\tbest: 0.9480401 (400)\ttotal: 1m 32s\tremaining: 18m 21s\n"}
+,{"stream_name":"stdout","time":2791.894179383,"data":"600:\ttest: 0.9494144\tbest: 0.9494144 (600)\ttotal: 2m 18s\tremaining: 17m 41s\n"}
+,{"stream_name":"stdout","time":2791.894188619,"data":"800:\ttest: 0.9501680\tbest: 0.9501680 (800)\ttotal: 3m 7s\tremaining: 17m 8s\n"}
+,{"stream_name":"stdout","time":2791.894192065,"data":"1000:\ttest: 0.9506289\tbest: 0.9506289 (1000)\ttotal: 3m 56s\tremaining: 16m 31s\n"}
+,{"stream_name":"stdout","time":2791.894195471,"data":"1200:\ttest: 0.9509671\tbest: 0.9509671 (1200)\ttotal: 4m 45s\tremaining: 15m 50s\n"}
+,{"stream_name":"stdout","time":2791.894198954,"data":"1400:\ttest: 0.9511788\tbest: 0.9511788 (1400)\ttotal: 5m 34s\tremaining: 15m 6s\n"}
+,{"stream_name":"stdout","time":2791.894202404,"data":"1600:\ttest: 0.9513621\tbest: 0.9513621 (1600)\ttotal: 6m 22s\tremaining: 14m 20s\n"}
+,{"stream_name":"stdout","time":2791.894205657,"data":"1800:\ttest: 0.9515020\tbest: 0.9515020 (1800)\ttotal: 7m 12s\tremaining: 13m 35s\n"}
+,{"stream_name":"stdout","time":2791.894208901,"data":"2000:\ttest: 0.9516089\tbest: 0.9516089 (2000)\ttotal: 8m\tremaining: 12m 48s\n"}
+,{"stream_name":"stdout","time":2791.894212308,"data":"2200:\ttest: 0.9516982\tbest: 0.9516988 (2196)\ttotal: 8m 49s\tremaining: 12m 1s\n"}
+,{"stream_name":"stdout","time":2791.894229922,"data":"2400:\ttest: 0.9517754\tbest: 0.9517754 (2400)\ttotal: 9m 37s\tremaining: 11m 13s\n"}
+,{"stream_name":"stdout","time":2791.8942362,"data":"2600:\ttest: 0.9518542\tbest: 0.9518542 (2600)\ttotal: 10m 26s\tremaining: 10m 26s\n"}
+,{"stream_name":"stdout","time":2791.894241862,"data":"2800:\ttest: 0.9519196\tbest: 0.9519196 (2800)\ttotal: 11m 16s\tremaining: 9m 39s\n"}
+,{"stream_name":"stdout","time":2791.89424725,"data":"3000:\ttest: 0.9519975\tbest: 0.9519975 (2999)\ttotal: 12m 4s\tremaining: 8m 50s\n"}
+,{"stream_name":"stdout","time":2791.894252425,"data":"3200:\ttest: 0.9520748\tbest: 0.9520748 (3200)\ttotal: 12m 52s\tremaining: 8m 2s\n"}
+,{"stream_name":"stdout","time":2791.894257321,"data":"3400:\ttest: 0.9521287\tbest: 0.9521304 (3390)\ttotal: 13m 41s\tremaining: 7m 14s\n"}
+,{"stream_name":"stdout","time":2791.894262015,"data":"3600:\ttest: 0.9521778\tbest: 0.9521778 (3600)\ttotal: 14m 30s\tremaining: 6m 26s\n"}
+,{"stream_name":"stdout","time":2791.894281144,"data":"3800:\ttest: 0.9522179\tbest: 0.9522192 (3787)\ttotal: 15m 19s\tremaining: 5m 38s\n"}
+,{"stream_name":"stdout","time":2791.894285275,"data":"4000:\ttest: 0.9522535\tbest: 0.9522535 (4000)\ttotal: 16m 8s\tremaining: 4m 50s\n"}
+,{"stream_name":"stdout","time":2791.894289009,"data":"4200:\ttest: 0.9522839\tbest: 0.9522851 (4191)\ttotal: 16m 57s\tremaining: 4m 1s\n"}
+,{"stream_name":"stdout","time":2791.894292765,"data":"4400:\ttest: 0.9523193\tbest: 0.9523193 (4400)\ttotal: 17m 45s\tremaining: 3m 13s\n"}
+,{"stream_name":"stdout","time":2791.894298477,"data":"4600:\ttest: 0.9523489\tbest: 0.9523516 (4585)\ttotal: 18m 34s\tremaining: 2m 25s\n"}
+,{"stream_name":"stdout","time":2791.894325881,"data":"4800:\ttest: 0.9523721\tbest: 0.9523726 (4789)\ttotal: 19m 23s\tremaining: 1m 36s\n"}
+,{"stream_name":"stdout","time":2791.89433147,"data":"5000:\ttest: 0.9523872\tbest: 0.9523872 (5000)\ttotal: 20m 13s\tremaining: 48.3s\n"}
+,{"stream_name":"stdout","time":2791.894336442,"data":"5199:\ttest: 0.9524100\tbest: 0.9524108 (5196)\ttotal: 21m 3s\tremaining: 0us\n"}
+,{"stream_name":"stdout","time":2791.894340132,"data":"bestTest = 0.9524108469\n"}
+,{"stream_name":"stdout","time":2791.894343595,"data":"bestIteration = 5196\n"}
+,{"stream_name":"stdout","time":2791.89434695,"data":"Shrink model to first 5197 iterations.\n"}
+,{"stream_name":"stdout","time":2791.894350417,"data":"catboost fold 2 AUC: 0.952411\n"}
+,{"stream_name":"stderr","time":2803.069570246,"data":"Default metric period is 5 because AUC is/are not implemented for GPU\n"}
+,{"stream_name":"stdout","time":4144.211564241,"data":"0:\ttest: 0.9256950\tbest: 0.9256950 (0)\ttotal: 260ms\tremaining: 22m 30s\n"}
+,{"stream_name":"stdout","time":4144.211619399,"data":"200:\ttest: 0.9455089\tbest: 0.9455089 (200)\ttotal: 45.5s\tremaining: 18m 51s\n"}
+,{"stream_name":"stdout","time":4144.211627366,"data":"400:\ttest: 0.9483824\tbest: 0.9483824 (400)\ttotal: 1m 31s\tremaining: 18m 18s\n"}
+,{"stream_name":"stdout","time":4144.211633333,"data":"600:\ttest: 0.9497221\tbest: 0.9497221 (600)\ttotal: 2m 18s\tremaining: 17m 42s\n"}
+,{"stream_name":"stdout","time":4144.211639357,"data":"800:\ttest: 0.9504418\tbest: 0.9504418 (800)\ttotal: 3m 8s\tremaining: 17m 12s\n"}
+,{"stream_name":"stdout","time":4144.211645167,"data":"1000:\ttest: 0.9508838\tbest: 0.9508838 (1000)\ttotal: 3m 57s\tremaining: 16m 38s\n"}
+,{"stream_name":"stdout","time":4144.211650823,"data":"1200:\ttest: 0.9511659\tbest: 0.9511660 (1199)\ttotal: 4m 46s\tremaining: 15m 55s\n"}
+,{"stream_name":"stdout","time":4144.21165636,"data":"1400:\ttest: 0.9514296\tbest: 0.9514296 (1400)\ttotal: 5m 35s\tremaining: 15m 11s\n"}
+,{"stream_name":"stdout","time":4144.211661981,"data":"1600:\ttest: 0.9516179\tbest: 0.9516179 (1599)\ttotal: 6m 24s\tremaining: 14m 24s\n"}
+,{"stream_name":"stdout","time":4144.211667771,"data":"1800:\ttest: 0.9517629\tbest: 0.9517629 (1800)\ttotal: 7m 12s\tremaining: 13m 36s\n"}
+,{"stream_name":"stdout","time":4144.211673208,"data":"2000:\ttest: 0.9518728\tbest: 0.9518728 (2000)\ttotal: 8m 1s\tremaining: 12m 50s\n"}
+,{"stream_name":"stdout","time":4144.211678804,"data":"2200:\ttest: 0.9519624\tbest: 0.9519624 (2200)\ttotal: 8m 50s\tremaining: 12m 2s\n"}
+,{"stream_name":"stdout","time":4144.211684643,"data":"2400:\ttest: 0.9520707\tbest: 0.9520707 (2400)\ttotal: 9m 38s\tremaining: 11m 14s\n"}
+,{"stream_name":"stdout","time":4144.21171313,"data":"2600:\ttest: 0.9521624\tbest: 0.9521624 (2600)\ttotal: 10m 29s\tremaining: 10m 28s\n"}
+,{"stream_name":"stdout","time":4144.211718158,"data":"2800:\ttest: 0.9522346\tbest: 0.9522346 (2800)\ttotal: 11m 19s\tremaining: 9m 42s\n"}
+,{"stream_name":"stdout","time":4144.211722246,"data":"3000:\ttest: 0.9522800\tbest: 0.9522800 (3000)\ttotal: 12m 9s\tremaining: 8m 54s\n"}
+,{"stream_name":"stdout","time":4144.211726356,"data":"3200:\ttest: 0.9523330\tbest: 0.9523345 (3187)\ttotal: 13m\tremaining: 8m 7s\n"}
+,{"stream_name":"stdout","time":4144.211730512,"data":"3400:\ttest: 0.9523727\tbest: 0.9523765 (3386)\ttotal: 13m 51s\tremaining: 7m 19s\n"}
+,{"stream_name":"stdout","time":4144.21173446,"data":"3600:\ttest: 0.9524167\tbest: 0.9524167 (3600)\ttotal: 14m 42s\tremaining: 6m 31s\n"}
+,{"stream_name":"stdout","time":4144.211738695,"data":"3800:\ttest: 0.9524514\tbest: 0.9524514 (3800)\ttotal: 15m 32s\tremaining: 5m 43s\n"}
+,{"stream_name":"stdout","time":4144.211742915,"data":"4000:\ttest: 0.9524804\tbest: 0.9524804 (4000)\ttotal: 16m 23s\tremaining: 4m 54s\n"}
+,{"stream_name":"stdout","time":4144.211746982,"data":"4200:\ttest: 0.9525221\tbest: 0.9525221 (4200)\ttotal: 17m 14s\tremaining: 4m 6s\n"}
+,{"stream_name":"stdout","time":4144.211750882,"data":"4400:\ttest: 0.9525582\tbest: 0.9525586 (4394)\ttotal: 18m 6s\tremaining: 3m 17s\n"}
+,{"stream_name":"stdout","time":4144.211754644,"data":"4600:\ttest: 0.9525765\tbest: 0.9525774 (4580)\ttotal: 18m 57s\tremaining: 2m 28s\n"}
+,{"stream_name":"stdout","time":4144.211759984,"data":"4800:\ttest: 0.9525824\tbest: 0.9525826 (4789)\ttotal: 19m 46s\tremaining: 1m 38s\n"}
+,{"stream_name":"stdout","time":4144.21176536,"data":"5000:\ttest: 0.9525991\tbest: 0.9526027 (4986)\ttotal: 20m 36s\tremaining: 49.2s\n"}
+,{"stream_name":"stdout","time":4144.211773659,"data":"5199:\ttest: 0.9525942\tbest: 0.9526027 (4986)\ttotal: 21m 24s\tremaining: 0us\n"}
+,{"stream_name":"stdout","time":4144.211779855,"data":"bestTest = 0.9526027441\n"}
+,{"stream_name":"stdout","time":4144.211785094,"data":"bestIteration = 4986\n"}
+,{"stream_name":"stdout","time":4144.211790215,"data":"Shrink model to first 4987 iterations.\n"}
+,{"stream_name":"stdout","time":4144.211795602,"data":"catboost fold 3 AUC: 0.952603\n"}
+,{"stream_name":"stderr","time":4144.977120272,"data":"/kaggle/working/campaign_project/src/registry.py:34: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.\n"}
+,{"stream_name":"stderr","time":4144.977159907,"data":"  df = pd.concat([df, pd.DataFrame([{c: row.get(c, \"\") for c in columns}])], ignore_index=True)\n"}
+,{"stream_name":"stdout","time":4194.906905028,"data":"{\n"}
+,{"stream_name":"stdout","time":4194.9069522,"data":"  \"name\": \"exp_cat_public_seed2027\",\n"}
+,{"stream_name":"stdout","time":4194.906970929,"data":"  \"model\": \"catboost\",\n"}
+,{"stream_name":"stdout","time":4194.906976982,"data":"  \"feature_set\": \"public_recipe\",\n"}
+,{"stream_name":"stdout","time":4194.906983058,"data":"  \"auc\": 0.9522042079816644,\n"}
+,{"stream_name":"stdout","time":4194.906988079,"data":"  \"fold_scores\": [\n"}
+,{"stream_name":"stdout","time":4194.906992584,"data":"    0.9516264042508848,\n"}
+,{"stream_name":"stdout","time":4194.907004059,"data":"    0.9524108341329423,\n"}
+,{"stream_name":"stdout","time":4194.907024429,"data":"    0.9526028116450884\n"}
+,{"stream_name":"stdout","time":4194.907027155,"data":"  ],\n"}
+,{"stream_name":"stdout","time":4194.907029462,"data":"  \"params\": {\n"}
+,{"stream_name":"stdout","time":4194.907031749,"data":"    \"iterations\": 5200,\n"}
+,{"stream_name":"stdout","time":4194.907034136,"data":"    \"learning_rate\": 0.022,\n"}
+,{"stream_name":"stdout","time":4194.907036628,"data":"    \"depth\": 8,\n"}
+,{"stream_name":"stdout","time":4194.907039007,"data":"    \"l2_leaf_reg\": 9.5,\n"}
+,{"stream_name":"stdout","time":4194.907041413,"data":"    \"random_strength\": 0.8,\n"}
+,{"stream_name":"stdout","time":4194.907043791,"data":"    \"bootstrap_type\": \"Bayesian\",\n"}
+,{"stream_name":"stdout","time":4194.907046179,"data":"    \"bagging_temperature\": 0.55,\n"}
+,{"stream_name":"stdout","time":4194.907049212,"data":"    \"auto_class_weights\": \"Balanced\",\n"}
+,{"stream_name":"stdout","time":4194.907064167,"data":"    \"od_wait\": 450\n"}
+,{"stream_name":"stdout","time":4194.907068233,"data":"  },\n"}
+,{"stream_name":"stdout","time":4194.907072047,"data":"  \"rows\": {\n"}
+,{"stream_name":"stdout","time":4194.907076092,"data":"    \"train\": 439140,\n"}
+,{"stream_name":"stdout","time":4194.907079922,"data":"    \"test\": 188165,\n"}
+,{"stream_name":"stdout","time":4194.907083292,"data":"    \"original\": 101371\n"}
+,{"stream_name":"stdout","time":4194.907086811,"data":"  }\n"}
+,{"stream_name":"stdout","time":4194.907090059,"data":"}\n"}
+,{"stream_name":"stdout","time":4194.907094328,"data":"GPU probe passed: {'nvidia_visible_devices': 'all', 'cuda_visible_devices': '', 'nvidia_smi_ok': True, 'torch_cuda_available': True, 'gpu_available': True, 'messages': [], 'nvidia_smi': ['Tesla P100-PCIE-16GB, 580.105.08, 16384 MiB'], 'torch_cuda_device_count': 1, 'torch_cuda_devices': ['Tesla P100-PCIE-16GB']}\n"}
+,{"stream_name":"stderr","time":4205.803606325,"data":"Default metric period is 5 because AUC is/are not implemented for GPU\n"}
+,{"stream_name":"stdout","time":5158.001644977,"data":"0:\ttest: 0.9164858\tbest: 0.9164858 (0)\ttotal: 167ms\tremaining: 14m 27s\n"}
+,{"stream_name":"stdout","time":5158.001707488,"data":"200:\ttest: 0.9431624\tbest: 0.9431624 (200)\ttotal: 34s\tremaining: 14m 4s\n"}
+,{"stream_name":"stdout","time":5158.001714267,"data":"400:\ttest: 0.9462785\tbest: 0.9462785 (400)\ttotal: 1m 7s\tremaining: 13m 31s\n"}
+,{"stream_name":"stdout","time":5158.001719283,"data":"600:\ttest: 0.9477899\tbest: 0.9477899 (600)\ttotal: 1m 42s\tremaining: 13m 1s\n"}
+,{"stream_name":"stdout","time":5158.001724228,"data":"800:\ttest: 0.9485809\tbest: 0.9485809 (800)\ttotal: 2m 16s\tremaining: 12m 30s\n"}
+,{"stream_name":"stdout","time":5158.0017297,"data":"1000:\ttest: 0.9490767\tbest: 0.9490769 (999)\ttotal: 2m 51s\tremaining: 11m 58s\n"}
+,{"stream_name":"stdout","time":5158.001734621,"data":"1200:\ttest: 0.9494225\tbest: 0.9494225 (1200)\ttotal: 3m 25s\tremaining: 11m 24s\n"}
+,{"stream_name":"stdout","time":5158.001739798,"data":"1400:\ttest: 0.9497281\tbest: 0.9497281 (1400)\ttotal: 4m\tremaining: 10m 52s\n"}
+,{"stream_name":"stdout","time":5158.001744674,"data":"1600:\ttest: 0.9499451\tbest: 0.9499451 (1600)\ttotal: 4m 35s\tremaining: 10m 18s\n"}
+,{"stream_name":"stdout","time":5158.001749438,"data":"1800:\ttest: 0.9501392\tbest: 0.9501392 (1800)\ttotal: 5m 9s\tremaining: 9m 44s\n"}
+,{"stream_name":"stdout","time":5158.001754235,"data":"2000:\ttest: 0.9503215\tbest: 0.9503215 (2000)\ttotal: 5m 44s\tremaining: 9m 10s\n"}
+,{"stream_name":"stdout","time":5158.001773133,"data":"2200:\ttest: 0.9504523\tbest: 0.9504524 (2199)\ttotal: 6m 19s\tremaining: 8m 36s\n"}
+,{"stream_name":"stdout","time":5158.001777179,"data":"2400:\ttest: 0.9505478\tbest: 0.9505483 (2399)\ttotal: 6m 55s\tremaining: 8m 3s\n"}
+,{"stream_name":"stdout","time":5158.001781035,"data":"2600:\ttest: 0.9506452\tbest: 0.9506455 (2599)\ttotal: 7m 29s\tremaining: 7m 29s\n"}
+,{"stream_name":"stdout","time":5158.00178484,"data":"2800:\ttest: 0.9507203\tbest: 0.9507203 (2800)\ttotal: 8m 4s\tremaining: 6m 54s\n"}
+,{"stream_name":"stdout","time":5158.001788687,"data":"3000:\ttest: 0.9508090\tbest: 0.9508090 (3000)\ttotal: 8m 39s\tremaining: 6m 20s\n"}
+,{"stream_name":"stdout","time":5158.001792599,"data":"3200:\ttest: 0.9508808\tbest: 0.9508808 (3200)\ttotal: 9m 14s\tremaining: 5m 46s\n"}
+,{"stream_name":"stdout","time":5158.001796688,"data":"3400:\ttest: 0.9509728\tbest: 0.9509728 (3400)\ttotal: 9m 49s\tremaining: 5m 11s\n"}
+,{"stream_name":"stdout","time":5158.001800573,"data":"3600:\ttest: 0.9510325\tbest: 0.9510326 (3598)\ttotal: 10m 24s\tremaining: 4m 37s\n"}
+,{"stream_name":"stdout","time":5158.001804387,"data":"3800:\ttest: 0.9510857\tbest: 0.9510857 (3798)\ttotal: 10m 59s\tremaining: 4m 2s\n"}
+,{"stream_name":"stdout","time":5158.001808205,"data":"4000:\ttest: 0.9511283\tbest: 0.9511283 (4000)\ttotal: 11m 34s\tremaining: 3m 28s\n"}
+,{"stream_name":"stdout","time":5158.001812087,"data":"4200:\ttest: 0.9511774\tbest: 0.9511774 (4200)\ttotal: 12m 9s\tremaining: 2m 53s\n"}
+,{"stream_name":"stdout","time":5158.001815869,"data":"4400:\ttest: 0.9512184\tbest: 0.9512194 (4393)\ttotal: 12m 44s\tremaining: 2m 18s\n"}
+,{"stream_name":"stdout","time":5158.001819697,"data":"4600:\ttest: 0.9512652\tbest: 0.9512658 (4596)\ttotal: 13m 19s\tremaining: 1m 44s\n"}
+,{"stream_name":"stdout","time":5158.001823432,"data":"4800:\ttest: 0.9512911\tbest: 0.9512912 (4799)\ttotal: 13m 55s\tremaining: 1m 9s\n"}
+,{"stream_name":"stdout","time":5158.001827132,"data":"5000:\ttest: 0.9513332\tbest: 0.9513332 (5000)\ttotal: 14m 30s\tremaining: 34.6s\n"}
+,{"stream_name":"stdout","time":5158.001832792,"data":"5199:\ttest: 0.9513658\tbest: 0.9513661 (5197)\ttotal: 15m 5s\tremaining: 0us\n"}
+,{"stream_name":"stdout","time":5158.001836635,"data":"bestTest = 0.9513661265\n"}
+,{"stream_name":"stdout","time":5158.001840028,"data":"bestIteration = 5197\n"}
+,{"stream_name":"stdout","time":5158.001843385,"data":"Shrink model to first 5198 iterations.\n"}
+,{"stream_name":"stdout","time":5158.001846922,"data":"catboost fold 1 AUC: 0.951366\n"}
+,{"stream_name":"stderr","time":5169.248648456,"data":"Default metric period is 5 because AUC is/are not implemented for GPU\n"}
+,{"stream_name":"stdout","time":6122.546844351,"data":"0:\ttest: 0.9148456\tbest: 0.9148456 (0)\ttotal: 135ms\tremaining: 11m 40s\n"}
+,{"stream_name":"stdout","time":6122.546921566,"data":"200:\ttest: 0.9443645\tbest: 0.9443645 (200)\ttotal: 33.4s\tremaining: 13m 50s\n"}
+,{"stream_name":"stdout","time":6122.546933154,"data":"400:\ttest: 0.9473779\tbest: 0.9473779 (400)\ttotal: 1m 7s\tremaining: 13m 24s\n"}
+,{"stream_name":"stdout","time":6122.546936891,"data":"600:\ttest: 0.9487057\tbest: 0.9487057 (600)\ttotal: 1m 41s\tremaining: 12m 57s\n"}
+,{"stream_name":"stdout","time":6122.54694037,"data":"800:\ttest: 0.9494687\tbest: 0.9494687 (800)\ttotal: 2m 16s\tremaining: 12m 27s\n"}
+,{"stream_name":"stdout","time":6122.546943809,"data":"1000:\ttest: 0.9499733\tbest: 0.9499733 (1000)\ttotal: 2m 50s\tremaining: 11m 57s\n"}
+,{"stream_name":"stdout","time":6122.546982282,"data":"1200:\ttest: 0.9503512\tbest: 0.9503512 (1200)\ttotal: 3m 25s\tremaining: 11m 25s\n"}
+,{"stream_name":"stdout","time":6122.546988814,"data":"1400:\ttest: 0.9506218\tbest: 0.9506225 (1397)\ttotal: 4m\tremaining: 10m 51s\n"}
+,{"stream_name":"stdout","time":6122.546993169,"data":"1600:\ttest: 0.9508596\tbest: 0.9508596 (1600)\ttotal: 4m 35s\tremaining: 10m 18s\n"}
+,{"stream_name":"stdout","time":6122.546997714,"data":"1800:\ttest: 0.9510627\tbest: 0.9510627 (1800)\ttotal: 5m 9s\tremaining: 9m 44s\n"}
+,{"stream_name":"stdout","time":6122.547001859,"data":"2000:\ttest: 0.9511897\tbest: 0.9511897 (2000)\ttotal: 5m 44s\tremaining: 9m 10s\n"}
+,{"stream_name":"stdout","time":6122.547005972,"data":"2200:\ttest: 0.9512954\tbest: 0.9512954 (2200)\ttotal: 6m 19s\tremaining: 8m 36s\n"}
+,{"stream_name":"stdout","time":6122.547009634,"data":"2400:\ttest: 0.9513903\tbest: 0.9513903 (2400)\ttotal: 6m 54s\tremaining: 8m 2s\n"}
+,{"stream_name":"stdout","time":6122.547013349,"data":"2600:\ttest: 0.9514791\tbest: 0.9514791 (2598)\ttotal: 7m 29s\tremaining: 7m 29s\n"}
+,{"stream_name":"stdout","time":6122.54701704,"data":"2800:\ttest: 0.9515632\tbest: 0.9515632 (2800)\ttotal: 8m 4s\tremaining: 6m 54s\n"}
+,{"stream_name":"stdout","time":6122.547020788,"data":"3000:\ttest: 0.9516495\tbest: 0.9516500 (2994)\ttotal: 8m 39s\tremaining: 6m 20s\n"}
+,{"stream_name":"stdout","time":6122.547024567,"data":"3200:\ttest: 0.9517246\tbest: 0.9517246 (3197)\ttotal: 9m 14s\tremaining: 5m 46s\n"}
+,{"stream_name":"stdout","time":6122.547028082,"data":"3400:\ttest: 0.9517824\tbest: 0.9517825 (3398)\ttotal: 9m 49s\tremaining: 5m 11s\n"}
+,{"stream_name":"stdout","time":6122.547031789,"data":"3600:\ttest: 0.9518278\tbest: 0.9518282 (3549)\ttotal: 10m 25s\tremaining: 4m 37s\n"}
+,{"stream_name":"stdout","time":6122.547036989,"data":"3800:\ttest: 0.9518855\tbest: 0.9518870 (3789)\ttotal: 11m\tremaining: 4m 2s\n"}
+,{"stream_name":"stdout","time":6122.547043653,"data":"4000:\ttest: 0.9519351\tbest: 0.9519352 (3992)\ttotal: 11m 35s\tremaining: 3m 28s\n"}
+,{"stream_name":"stdout","time":6122.547046228,"data":"4200:\ttest: 0.9519931\tbest: 0.9519931 (4199)\ttotal: 12m 11s\tremaining: 2m 53s\n"}
+,{"stream_name":"stdout","time":6122.547048717,"data":"4400:\ttest: 0.9520451\tbest: 0.9520457 (4399)\ttotal: 12m 46s\tremaining: 2m 19s\n"}
+,{"stream_name":"stdout","time":6122.547051244,"data":"4600:\ttest: 0.9520825\tbest: 0.9520833 (4599)\ttotal: 13m 21s\tremaining: 1m 44s\n"}
+,{"stream_name":"stdout","time":6122.547053701,"data":"4800:\ttest: 0.9521176\tbest: 0.9521176 (4800)\ttotal: 13m 56s\tremaining: 1m 9s\n"}
+,{"stream_name":"stdout","time":6122.547056148,"data":"5000:\ttest: 0.9521502\tbest: 0.9521502 (5000)\ttotal: 14m 32s\tremaining: 34.7s\n"}
+,{"stream_name":"stdout","time":6122.54705988,"data":"5199:\ttest: 0.9521801\tbest: 0.9521802 (5197)\ttotal: 15m 7s\tremaining: 0us\n"}
+,{"stream_name":"stdout","time":6122.5470624,"data":"bestTest = 0.9521802068\n"}
+,{"stream_name":"stdout","time":6122.547064669,"data":"bestIteration = 5197\n"}
+,{"stream_name":"stdout","time":6122.547067774,"data":"Shrink model to first 5198 iterations.\n"}
+,{"stream_name":"stdout","time":6122.547084533,"data":"catboost fold 2 AUC: 0.952180\n"}
+,{"stream_name":"stderr","time":6133.698178869,"data":"Default metric period is 5 because AUC is/are not implemented for GPU\n"}
+,{"stream_name":"stdout","time":7087.468538522,"data":"0:\ttest: 0.9175390\tbest: 0.9175390 (0)\ttotal: 170ms\tremaining: 14m 41s\n"}
+,{"stream_name":"stdout","time":7087.468600722,"data":"200:\ttest: 0.9432612\tbest: 0.9432612 (200)\ttotal: 34s\tremaining: 14m 4s\n"}
+,{"stream_name":"stdout","time":7087.468608318,"data":"400:\ttest: 0.9462819\tbest: 0.9462819 (400)\ttotal: 1m 7s\tremaining: 13m 32s\n"}
+,{"stream_name":"stdout","time":7087.46861365,"data":"600:\ttest: 0.9476581\tbest: 0.9476581 (600)\ttotal: 1m 42s\tremaining: 13m 2s\n"}
+,{"stream_name":"stdout","time":7087.468618546,"data":"800:\ttest: 0.9485191\tbest: 0.9485191 (800)\ttotal: 2m 16s\tremaining: 12m 30s\n"}
+,{"stream_name":"stdout","time":7087.468623344,"data":"1000:\ttest: 0.9490200\tbest: 0.9490200 (1000)\ttotal: 2m 51s\tremaining: 12m\n"}
+,{"stream_name":"stdout","time":7087.468628453,"data":"1200:\ttest: 0.9493918\tbest: 0.9493918 (1200)\ttotal: 3m 27s\tremaining: 11m 29s\n"}
+,{"stream_name":"stdout","time":7087.468638931,"data":"1400:\ttest: 0.9496648\tbest: 0.9496648 (1400)\ttotal: 4m 1s\tremaining: 10m 54s\n"}
+,{"stream_name":"stdout","time":7087.468642781,"data":"1600:\ttest: 0.9498883\tbest: 0.9498883 (1600)\ttotal: 4m 36s\tremaining: 10m 21s\n"}
+,{"stream_name":"stdout","time":7087.468646185,"data":"1800:\ttest: 0.9500580\tbest: 0.9500580 (1800)\ttotal: 5m 10s\tremaining: 9m 46s\n"}
+,{"stream_name":"stdout","time":7087.468650087,"data":"2000:\ttest: 0.9502323\tbest: 0.9502323 (2000)\ttotal: 5m 45s\tremaining: 9m 11s\n"}
+,{"stream_name":"stdout","time":7087.468653402,"data":"2200:\ttest: 0.9503699\tbest: 0.9503699 (2200)\ttotal: 6m 19s\tremaining: 8m 37s\n"}
+,{"stream_name":"stdout","time":7087.468656684,"data":"2400:\ttest: 0.9504824\tbest: 0.9504824 (2400)\ttotal: 6m 54s\tremaining: 8m 3s\n"}
+,{"stream_name":"stdout","time":7087.468660052,"data":"2600:\ttest: 0.9505833\tbest: 0.9505839 (2596)\ttotal: 7m 29s\tremaining: 7m 29s\n"}
+,{"stream_name":"stdout","time":7087.468663272,"data":"2800:\ttest: 0.9506609\tbest: 0.9506612 (2799)\ttotal: 8m 5s\tremaining: 6m 55s\n"}
+,{"stream_name":"stdout","time":7087.468666621,"data":"3000:\ttest: 0.9507475\tbest: 0.9507487 (2994)\ttotal: 8m 39s\tremaining: 6m 20s\n"}
+,{"stream_name":"stdout","time":7087.468669811,"data":"3200:\ttest: 0.9508245\tbest: 0.9508245 (3200)\ttotal: 9m 15s\tremaining: 5m 46s\n"}
+,{"stream_name":"stdout","time":7087.4686904,"data":"3400:\ttest: 0.9508872\tbest: 0.9508872 (3400)\ttotal: 9m 50s\tremaining: 5m 12s\n"}
+,{"stream_name":"stdout","time":7087.468696619,"data":"3600:\ttest: 0.9509431\tbest: 0.9509434 (3598)\ttotal: 10m 25s\tremaining: 4m 37s\n"}
+,{"stream_name":"stdout","time":7087.468702313,"data":"3800:\ttest: 0.9509923\tbest: 0.9509923 (3800)\ttotal: 11m\tremaining: 4m 3s\n"}
+,{"stream_name":"stdout","time":7087.468707787,"data":"4000:\ttest: 0.9510410\tbest: 0.9510410 (4000)\ttotal: 11m 36s\tremaining: 3m 28s\n"}
+,{"stream_name":"stdout","time":7087.468712505,"data":"4200:\ttest: 0.9510877\tbest: 0.9510878 (4199)\ttotal: 12m 11s\tremaining: 2m 53s\n"}
+,{"stream_name":"stdout","time":7087.468717252,"data":"4400:\ttest: 0.9511274\tbest: 0.9511274 (4400)\ttotal: 12m 46s\tremaining: 2m 19s\n"}
+,{"stream_name":"stdout","time":7087.468721955,"data":"4600:\ttest: 0.9511675\tbest: 0.9511678 (4598)\ttotal: 13m 21s\tremaining: 1m 44s\n"}
+,{"stream_name":"stdout","time":7087.468726625,"data":"4800:\ttest: 0.9511999\tbest: 0.9511999 (4800)\ttotal: 13m 57s\tremaining: 1m 9s\n"}
+,{"stream_name":"stdout","time":7087.468746675,"data":"5000:\ttest: 0.9512393\tbest: 0.9512398 (4989)\ttotal: 14m 32s\tremaining: 34.7s\n"}
+,{"stream_name":"stdout","time":7087.468758057,"data":"5199:\ttest: 0.9512765\tbest: 0.9512765 (5197)\ttotal: 15m 7s\tremaining: 0us\n"}
+,{"stream_name":"stdout","time":7087.46876104,"data":"bestTest = 0.9512765408\n"}
+,{"stream_name":"stdout","time":7087.468763313,"data":"bestIteration = 5197\n"}
+,{"stream_name":"stdout","time":7087.468765576,"data":"Shrink model to first 5198 iterations.\n"}
+,{"stream_name":"stdout","time":7087.468767915,"data":"catboost fold 3 AUC: 0.951277\n"}
+,{"stream_name":"stdout","time":7138.704467953,"data":"{\n"}
+,{"stream_name":"stdout","time":7138.70452091,"data":"  \"name\": \"exp_cat_public_shallow_seed3031\",\n"}
+,{"stream_name":"stdout","time":7138.704526283,"data":"  \"model\": \"catboost\",\n"}
+,{"stream_name":"stdout","time":7138.704529687,"data":"  \"feature_set\": \"public_recipe\",\n"}
+,{"stream_name":"stdout","time":7138.704533168,"data":"  \"auc\": 0.9516024735898773,\n"}
+,{"stream_name":"stdout","time":7138.704536457,"data":"  \"fold_scores\": [\n"}
+,{"stream_name":"stdout","time":7138.704539565,"data":"    0.9513661724403265,\n"}
+,{"stream_name":"stdout","time":7138.704543003,"data":"    0.9521802884798269,\n"}
+,{"stream_name":"stdout","time":7138.704546346,"data":"    0.9512765617354889\n"}
+,{"stream_name":"stdout","time":7138.704549302,"data":"  ],\n"}
+,{"stream_name":"stdout","time":7138.704552285,"data":"  \"params\": {\n"}
+,{"stream_name":"stdout","time":7138.704555361,"data":"    \"iterations\": 5200,\n"}
+,{"stream_name":"stdout","time":7138.704558423,"data":"    \"learning_rate\": 0.026,\n"}
+,{"stream_name":"stdout","time":7138.70456159,"data":"    \"depth\": 6,\n"}
+,{"stream_name":"stdout","time":7138.70456462,"data":"    \"l2_leaf_reg\": 10.5,\n"}
+,{"stream_name":"stdout","time":7138.704567885,"data":"    \"random_strength\": 1.1,\n"}
+,{"stream_name":"stdout","time":7138.704570964,"data":"    \"bootstrap_type\": \"Bayesian\",\n"}
+,{"stream_name":"stdout","time":7138.704574055,"data":"    \"bagging_temperature\": 0.65,\n"}
+,{"stream_name":"stdout","time":7138.704577248,"data":"    \"auto_class_weights\": \"Balanced\",\n"}
+,{"stream_name":"stdout","time":7138.704580343,"data":"    \"od_wait\": 450\n"}
+,{"stream_name":"stdout","time":7138.704583355,"data":"  },\n"}
+,{"stream_name":"stdout","time":7138.704586288,"data":"  \"rows\": {\n"}
+,{"stream_name":"stdout","time":7138.704589332,"data":"    \"train\": 439140,\n"}
+,{"stream_name":"stdout","time":7138.7045924,"data":"    \"test\": 188165,\n"}
+,{"stream_name":"stdout","time":7138.704595432,"data":"    \"original\": 101371\n"}
+,{"stream_name":"stdout","time":7138.704598488,"data":"  }\n"}
+,{"stream_name":"stdout","time":7138.704601445,"data":"}\n"}
+,{"stream_name":"stdout","time":7138.70460471,"data":"GPU probe passed: {'nvidia_visible_devices': 'all', 'cuda_visible_devices': '', 'nvidia_smi_ok': True, 'torch_cuda_available': True, 'gpu_available': True, 'messages': [], 'nvidia_smi': ['Tesla P100-PCIE-16GB, 580.105.08, 16384 MiB'], 'torch_cuda_device_count': 1, 'torch_cuda_devices': ['Tesla P100-PCIE-16GB']}\n"}
+,{"stream_name":"stderr","time":7176.453906704,"data":"/usr/local/lib/python3.12/dist-packages/xgboost/core.py:751: UserWarning: [23:29:19] WARNING: /__w/xgboost/xgboost/src/common/error_msg.cc:62: Falling back to prediction using DMatrix due to mismatched devices. This might lead to higher memory usage and slower performance. XGBoost is running on: cuda:0, while the input data is on: cpu.\n"}
+,{"stream_name":"stderr","time":7176.453982435,"data":"Potential solutions:\n"}
+,{"stream_name":"stderr","time":7176.453988157,"data":"- Use a data structure that matches the device ordinal in the booster.\n"}
+,{"stream_name":"stderr","time":7176.4539971,"data":"- Set the device for booster before call to inplace_predict.\n"}
+,{"stream_name":"stderr","time":7176.454000318,"data":"\n"}
+,{"stream_name":"stderr","time":7176.454002708,"data":"This warning will only be shown once.\n"}
+,{"stream_name":"stderr","time":7176.45400517,"data":"\n"}
+,{"stream_name":"stderr","time":7176.454007541,"data":"  return func(**kwargs)\n"}
+,{"stream_name":"stdout","time":7179.087586356,"data":"xgb fold 1 AUC: 0.951553\n"}
+,{"stream_name":"stdout","time":7212.70435791,"data":"xgb fold 2 AUC: 0.951766\n"}
+,{"stream_name":"stdout","time":7245.802637972,"data":"xgb fold 3 AUC: 0.952457\n"}
+,{"stream_name":"stdout","time":7247.035014589,"data":"{\n"}
+,{"stream_name":"stdout","time":7247.0350602,"data":"  \"name\": \"exp_xgb_public_depth8_seed4321\",\n"}
+,{"stream_name":"stdout","time":7247.035065355,"data":"  \"model\": \"xgboost\",\n"}
+,{"stream_name":"stdout","time":7247.035068937,"data":"  \"feature_set\": \"public_recipe\",\n"}
+,{"stream_name":"stdout","time":7247.03507267,"data":"  \"auc\": 0.9519244158216967,\n"}
+,{"stream_name":"stdout","time":7247.035076154,"data":"  \"fold_scores\": [\n"}
+,{"stream_name":"stdout","time":7247.035079388,"data":"    0.951553048682709,\n"}
+,{"stream_name":"stdout","time":7247.035082534,"data":"    0.9517656403375415,\n"}
+,{"stream_name":"stdout","time":7247.035085643,"data":"    0.9524574903134047\n"}
+,{"stream_name":"stdout","time":7247.03508866,"data":"  ],\n"}
+,{"stream_name":"stdout","time":7247.035091709,"data":"  \"params\": {\n"}
+,{"stream_name":"stdout","time":7247.035094964,"data":"    \"n_estimators\": 1200,\n"}
+,{"stream_name":"stdout","time":7247.035098178,"data":"    \"learning_rate\": 0.031,\n"}
+,{"stream_name":"stdout","time":7247.035101425,"data":"    \"max_depth\": 8,\n"}
+,{"stream_name":"stdout","time":7247.035104578,"data":"    \"min_child_weight\": 5,\n"}
+,{"stream_name":"stdout","time":7247.035107694,"data":"    \"subsample\": 0.85,\n"}
+,{"stream_name":"stdout","time":7247.035110774,"data":"    \"colsample_bytree\": 0.82,\n"}
+,{"stream_name":"stdout","time":7247.035113861,"data":"    \"reg_lambda\": 5.5,\n"}
+,{"stream_name":"stdout","time":7247.035116942,"data":"    \"reg_alpha\": 0.1\n"}
+,{"stream_name":"stdout","time":7247.03512003,"data":"  },\n"}
+,{"stream_name":"stdout","time":7247.035123065,"data":"  \"rows\": {\n"}
+,{"stream_name":"stdout","time":7247.035126195,"data":"    \"train\": 439140,\n"}
+,{"stream_name":"stdout","time":7247.035129312,"data":"    \"test\": 188165,\n"}
+,{"stream_name":"stdout","time":7247.035132456,"data":"    \"original\": 101371\n"}
+,{"stream_name":"stdout","time":7247.035135607,"data":"  }\n"}
+,{"stream_name":"stdout","time":7247.035138634,"data":"}\n"}
+,{"stream_name":"stdout","time":7249.569776335,"data":"+ /usr/bin/python3 /kaggle/working/campaign_project/campaign.py --config /kaggle/working/campaign_project/campaign_config.yaml blend\n"}
+,{"stream_name":"stderr","time":7338.712002659,"data":"/kaggle/working/campaign_project/src/registry.py:34: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.\n"}
+,{"stream_name":"stderr","time":7338.712056361,"data":"  df = pd.concat([df, pd.DataFrame([{c: row.get(c, \"\") for c in columns}])], ignore_index=True)\n"}
+,{"stream_name":"stdout","time":7338.718710848,"data":"{\n"}
+,{"stream_name":"stdout","time":7338.71872953,"data":"  \"auc\": 0.9530161784023374,\n"}
+,{"stream_name":"stdout","time":7338.718734488,"data":"  \"weights\": {\n"}
+,{"stream_name":"stdout","time":7338.718738232,"data":"    \"20260508_213004_exp_cat_public_seed2027/oof\": 0.41087759467685253,\n"}
+,{"stream_name":"stdout","time":7338.718741938,"data":"    \"20260508_223847_exp_cat_public_shallow_seed3031/oof\": 0.15912240532314742,\n"}
+,{"stream_name":"stdout","time":7338.718746025,"data":"    \"20260508_232751_exp_xgb_public_depth8_seed4321/oof\": 0.43\n"}
+,{"stream_name":"stdout","time":7338.718752427,"data":"  },\n"}
+,{"stream_name":"stdout","time":7338.718764284,"data":"  \"submission_path\": \"outputs/blends/20260508_233034_coordinate/blend_submission.csv\",\n"}
+,{"stream_name":"stdout","time":7338.718768834,"data":"  \"oof_path\": \"outputs/blends/20260508_233034_coordinate/blend_oof.npy\",\n"}
+,{"stream_name":"stdout","time":7338.718773589,"data":"  \"test_path\": \"outputs/blends/20260508_233034_coordinate/blend_test.npy\"\n"}
+,{"stream_name":"stdout","time":7338.718777723,"data":"}\n"}
+,{"stream_name":"stdout","time":7338.87506532,"data":"+ /usr/bin/python3 /kaggle/working/campaign_project/campaign.py --config /kaggle/working/campaign_project/campaign_config.yaml stack\n"}
+,{"stream_name":"stdout","time":7344.672928557,"data":"{\n"}
+,{"stream_name":"stdout","time":7344.672989079,"data":"  \"auc\": 0.9529136469078039,\n"}
+,{"stream_name":"stdout","time":7344.672998484,"data":"  \"features\": [\n"}
+,{"stream_name":"stdout","time":7344.673005228,"data":"    \"20260508_213004_exp_cat_public_seed2027/oof\",\n"}
+,{"stream_name":"stdout","time":7344.673011601,"data":"    \"20260508_223847_exp_cat_public_shallow_seed3031/oof\",\n"}
+,{"stream_name":"stdout","time":7344.67301753,"data":"    \"20260508_232751_exp_xgb_public_depth8_seed4321/oof\"\n"}
+,{"stream_name":"stdout","time":7344.673023231,"data":"  ],\n"}
+,{"stream_name":"stdout","time":7344.673028484,"data":"  \"oof_path\": \"outputs/stacks/20260508_233204_logistic/stack_oof.npy\",\n"}
+,{"stream_name":"stdout","time":7344.673046126,"data":"  \"test_path\": \"outputs/stacks/20260508_233204_logistic/stack_test.npy\",\n"}
+,{"stream_name":"stdout","time":7344.673050432,"data":"  \"submission_path\": \"outputs/stacks/20260508_233204_logistic/stack_submission.csv\"\n"}
+,{"stream_name":"stdout","time":7344.673054485,"data":"}\n"}
+,{"stream_name":"stdout","time":7344.84149792,"data":"+ /usr/bin/python3 /kaggle/working/campaign_project/campaign.py --config /kaggle/working/campaign_project/campaign_config.yaml report\n"}
+,{"stream_name":"stdout","time":7346.057559595,"data":"Wrote outputs/reports/latest_report.md and outputs/latest_report.md\n"}
+,{"stream_name":"stdout","time":7350.092603048,"data":"Wrote /kaggle/working/artifacts.zip\n"}
+,{"stream_name":"stderr","time":7352.356818637,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":7352.356847377,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":7352.576024348,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":7352.576061857,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":7353.211991399,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":7353.972349345,"data":"[NbConvertApp] Writing 321609 bytes to __results__.html\n"}
+]

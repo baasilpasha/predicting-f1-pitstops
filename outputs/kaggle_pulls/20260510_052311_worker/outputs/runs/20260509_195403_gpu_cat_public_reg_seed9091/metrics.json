@@ -1,0 +1,27 @@
+{
+  "name": "gpu_cat_public_reg_seed9091",
+  "model": "catboost",
+  "feature_set": "public_recipe",
+  "auc": 0.9521180646228793,
+  "fold_scores": [
+    0.9517706256560464,
+    0.9517518371600693,
+    0.9528391533971
+  ],
+  "params": {
+    "iterations": 6200,
+    "learning_rate": 0.019,
+    "depth": 8,
+    "l2_leaf_reg": 13.5,
+    "random_strength": 1.1,
+    "bootstrap_type": "Bayesian",
+    "bagging_temperature": 0.7,
+    "auto_class_weights": "Balanced",
+    "od_wait": 500
+  },
+  "rows": {
+    "train": 439140,
+    "test": 188165,
+    "original": 101371
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "scores": {
+    "lgb_fast_64": 0.9432558000975958,
+    "lgb_fast_96": 0.9438241465782513,
+    "lgb_fast_128": 0.9446390452887469
+  },
+  "blend_auc": 0.9447576502499566,
+  "weights": {
+    "lgb_fast_64": 0.08,
+    "lgb_fast_96": 0.2,
+    "lgb_fast_128": 0.72
+  },
+  "submission_file": "outputs/submission_lgbm_cv_optimized.csv"
+}

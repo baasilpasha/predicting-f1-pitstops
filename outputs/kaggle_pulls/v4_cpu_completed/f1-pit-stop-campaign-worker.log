@@ -1,0 +1,102 @@
+[{"stream_name":"stdout","time":1.021341743,"data":"+ /usr/bin/python3 /kaggle/working/campaign_project/campaign.py --config /kaggle/working/campaign_project/campaign_config.yaml audit\n"}
+,{"stream_name":"stdout","time":7.338819711,"data":"{\n"}
+,{"stream_name":"stdout","time":7.338867545,"data":"  \"ok\": true,\n"}
+,{"stream_name":"stdout","time":7.338874466,"data":"  \"issues\": [],\n"}
+,{"stream_name":"stdout","time":7.338880713,"data":"  \"train_rows\": 439140,\n"}
+,{"stream_name":"stdout","time":7.338887094,"data":"  \"test_rows\": 188165,\n"}
+,{"stream_name":"stdout","time":7.338893251,"data":"  \"original_rows\": 101371,\n"}
+,{"stream_name":"stdout","time":7.338898924,"data":"  \"original_columns\": [\n"}
+,{"stream_name":"stdout","time":7.338905137,"data":"    \"Driver\",\n"}
+,{"stream_name":"stdout","time":7.338911116,"data":"    \"LapNumber\",\n"}
+,{"stream_name":"stdout","time":7.338917096,"data":"    \"Compound\",\n"}
+,{"stream_name":"stdout","time":7.338922752,"data":"    \"Stint\",\n"}
+,{"stream_name":"stdout","time":7.338928762,"data":"    \"TyreLife\",\n"}
+,{"stream_name":"stdout","time":7.338934677,"data":"    \"Position\",\n"}
+,{"stream_name":"stdout","time":7.338940671,"data":"    \"LapTime (s)\",\n"}
+,{"stream_name":"stdout","time":7.338947106,"data":"    \"Race\",\n"}
+,{"stream_name":"stdout","time":7.338964375,"data":"    \"Year\",\n"}
+,{"stream_name":"stdout","time":7.338970319,"data":"    \"LapTime_Delta\",\n"}
+,{"stream_name":"stdout","time":7.338976185,"data":"    \"Cumulative_Degradation\",\n"}
+,{"stream_name":"stdout","time":7.3389823849999996,"data":"    \"PitStop\",\n"}
+,{"stream_name":"stdout","time":7.338988168,"data":"    \"PitNextLap\",\n"}
+,{"stream_name":"stdout","time":7.338994063,"data":"    \"RaceProgress\",\n"}
+,{"stream_name":"stdout","time":7.339000173,"data":"    \"Position_Change\"\n"}
+,{"stream_name":"stdout","time":7.339006042,"data":"  ]\n"}
+,{"stream_name":"stdout","time":7.339011774,"data":"}\n"}
+,{"stream_name":"stdout","time":7.639184126,"data":"+ /usr/bin/python3 /kaggle/working/campaign_project/campaign.py --config /kaggle/working/campaign_project/campaign_config.yaml run\n"}
+,{"stream_name":"stdout","time":92.961670596,"data":"Experiment failed but campaign continues: cb_public_recipe_seed_42 -\u003e catboost/cuda/cuda_lib/cuda_base.h:265: CUDA error 35: CUDA driver version is insufficient for CUDA runtime version\n"}
+,{"stream_name":"stdout","time":168.865020808,"data":"Experiment failed but campaign continues: cb_public_recipe_seed_777 -\u003e catboost/cuda/cuda_lib/cuda_manager.cpp:201: Condition violated: `State == nullptr'\n"}
+,{"stream_name":"stdout","time":180.842522906,"data":"Experiment failed but campaign continues: cb_sequence_v2_seed_42 -\u003e catboost/cuda/cuda_lib/cuda_manager.cpp:201: Condition violated: `State == nullptr'\n"}
+,{"stream_name":"stdout","time":265.306802479,"data":"Experiment failed but campaign continues: cb_combined_seed_42 -\u003e catboost/cuda/cuda_lib/cuda_manager.cpp:201: Condition violated: `State == nullptr'\n"}
+,{"stream_name":"stdout","time":345.865315104,"data":"Experiment failed but campaign continues: lgbm_public_recipe_diverse -\u003e No OpenCL device found\n"}
+,{"stream_name":"stderr","time":424.400027896,"data":"/usr/local/lib/python3.12/dist-packages/xgboost/training.py:200: UserWarning: [04:30:42] WARNING: /__w/xgboost/xgboost/src/context.cc:53: No visible GPU is found, setting device to CPU.\n"}
+,{"stream_name":"stderr","time":424.40010987,"data":"  bst.update(dtrain, iteration=i, fobj=obj)\n"}
+,{"stream_name":"stderr","time":424.400118365,"data":"/usr/local/lib/python3.12/dist-packages/xgboost/training.py:200: UserWarning: [04:30:42] WARNING: /__w/xgboost/xgboost/src/context.cc:207: Device is changed from GPU to CPU as we couldn't find any available GPU on the system.\n"}
+,{"stream_name":"stderr","time":424.400231787,"data":"  bst.update(dtrain, iteration=i, fobj=obj)\n"}
+,{"stream_name":"stdout","time":842.481511733,"data":"xgb fold 1 AUC: 0.951732\n"}
+,{"stream_name":"stderr","time":850.945363445,"data":"/usr/local/lib/python3.12/dist-packages/xgboost/training.py:200: UserWarning: [04:37:48] WARNING: /__w/xgboost/xgboost/src/context.cc:53: No visible GPU is found, setting device to CPU.\n"}
+,{"stream_name":"stderr","time":850.945410524,"data":"  bst.update(dtrain, iteration=i, fobj=obj)\n"}
+,{"stream_name":"stderr","time":850.945416485,"data":"/usr/local/lib/python3.12/dist-packages/xgboost/training.py:200: UserWarning: [04:37:48] WARNING: /__w/xgboost/xgboost/src/context.cc:207: Device is changed from GPU to CPU as we couldn't find any available GPU on the system.\n"}
+,{"stream_name":"stderr","time":850.945423374,"data":"  bst.update(dtrain, iteration=i, fobj=obj)\n"}
+,{"stream_name":"stdout","time":1269.517180087,"data":"xgb fold 2 AUC: 0.951312\n"}
+,{"stream_name":"stderr","time":1277.972288294,"data":"/usr/local/lib/python3.12/dist-packages/xgboost/training.py:200: UserWarning: [04:44:55] WARNING: /__w/xgboost/xgboost/src/context.cc:53: No visible GPU is found, setting device to CPU.\n"}
+,{"stream_name":"stderr","time":1277.972337951,"data":"  bst.update(dtrain, iteration=i, fobj=obj)\n"}
+,{"stream_name":"stderr","time":1277.972344053,"data":"/usr/local/lib/python3.12/dist-packages/xgboost/training.py:200: UserWarning: [04:44:55] WARNING: /__w/xgboost/xgboost/src/context.cc:207: Device is changed from GPU to CPU as we couldn't find any available GPU on the system.\n"}
+,{"stream_name":"stderr","time":1277.972351436,"data":"  bst.update(dtrain, iteration=i, fobj=obj)\n"}
+,{"stream_name":"stdout","time":1686.638034327,"data":"xgb fold 3 AUC: 0.951533\n"}
+,{"stream_name":"stdout","time":1688.718284455,"data":"{\n"}
+,{"stream_name":"stdout","time":1688.718342345,"data":"  \"name\": \"xgb_public_recipe_diverse\",\n"}
+,{"stream_name":"stdout","time":1688.718348842,"data":"  \"model\": \"xgboost\",\n"}
+,{"stream_name":"stdout","time":1688.718352805,"data":"  \"feature_set\": \"public_recipe\",\n"}
+,{"stream_name":"stdout","time":1688.718374605,"data":"  \"auc\": 0.9515222785241484,\n"}
+,{"stream_name":"stdout","time":1688.71838163,"data":"  \"fold_scores\": [\n"}
+,{"stream_name":"stdout","time":1688.718388021,"data":"    0.9517320802075578,\n"}
+,{"stream_name":"stdout","time":1688.71839443,"data":"    0.9513120207137342,\n"}
+,{"stream_name":"stdout","time":1688.718400371,"data":"    0.9515333189611748\n"}
+,{"stream_name":"stdout","time":1688.718405685,"data":"  ],\n"}
+,{"stream_name":"stdout","time":1688.718411023,"data":"  \"params\": {\n"}
+,{"stream_name":"stdout","time":1688.718416777,"data":"    \"n_estimators\": 1200,\n"}
+,{"stream_name":"stdout","time":1688.718422513,"data":"    \"learning_rate\": 0.035,\n"}
+,{"stream_name":"stdout","time":1688.718434374,"data":"    \"max_depth\": 7,\n"}
+,{"stream_name":"stdout","time":1688.718438313,"data":"    \"subsample\": 0.85,\n"}
+,{"stream_name":"stdout","time":1688.718441949,"data":"    \"colsample_bytree\": 0.8\n"}
+,{"stream_name":"stdout","time":1688.718445505,"data":"  },\n"}
+,{"stream_name":"stdout","time":1688.718449211,"data":"  \"rows\": {\n"}
+,{"stream_name":"stdout","time":1688.718452728,"data":"    \"train\": 439140,\n"}
+,{"stream_name":"stdout","time":1688.718456729,"data":"    \"test\": 188165,\n"}
+,{"stream_name":"stdout","time":1688.718461165,"data":"    \"original\": 101371\n"}
+,{"stream_name":"stdout","time":1688.718517018,"data":"  }\n"}
+,{"stream_name":"stdout","time":1688.718525134,"data":"}\n"}
+,{"stream_name":"stdout","time":1688.718529332,"data":"Completed with 5 failed experiments.\n"}
+,{"stream_name":"stdout","time":1689.470217573,"data":"+ /usr/bin/python3 /kaggle/working/campaign_project/campaign.py --config /kaggle/working/campaign_project/campaign_config.yaml blend\n"}
+,{"stream_name":"stderr","time":1704.826064055,"data":"/kaggle/working/campaign_project/src/registry.py:34: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.\n"}
+,{"stream_name":"stderr","time":1704.826121674,"data":"  df = pd.concat([df, pd.DataFrame([{c: row.get(c, \"\") for c in columns}])], ignore_index=True)\n"}
+,{"stream_name":"stdout","time":1704.835843101,"data":"{\n"}
+,{"stream_name":"stdout","time":1704.835918442,"data":"  \"auc\": 0.9515222785241484,\n"}
+,{"stream_name":"stdout","time":1704.835928567,"data":"  \"weights\": {\n"}
+,{"stream_name":"stdout","time":1704.83593445,"data":"    \"20260508_042924_xgb_public_recipe_diverse/oof\": 1.0\n"}
+,{"stream_name":"stdout","time":1704.835940231,"data":"  },\n"}
+,{"stream_name":"stdout","time":1704.835945516,"data":"  \"submission_path\": \"outputs/blends/20260508_045150_coordinate/blend_submission.csv\",\n"}
+,{"stream_name":"stdout","time":1704.835951933,"data":"  \"oof_path\": \"outputs/blends/20260508_045150_coordinate/blend_oof.npy\",\n"}
+,{"stream_name":"stdout","time":1704.835959825,"data":"  \"test_path\": \"outputs/blends/20260508_045150_coordinate/blend_test.npy\"\n"}
+,{"stream_name":"stdout","time":1704.835967819,"data":"}\n"}
+,{"stream_name":"stdout","time":1705.089383945,"data":"+ /usr/bin/python3 /kaggle/working/campaign_project/campaign.py --config /kaggle/working/campaign_project/campaign_config.yaml stack\n"}
+,{"stream_name":"stdout","time":1711.120097743,"data":"{\n"}
+,{"stream_name":"stdout","time":1711.120161986,"data":"  \"auc\": 0.9514482399692242,\n"}
+,{"stream_name":"stdout","time":1711.120176066,"data":"  \"features\": [\n"}
+,{"stream_name":"stdout","time":1711.120180174,"data":"    \"20260508_042924_xgb_public_recipe_diverse/oof\"\n"}
+,{"stream_name":"stdout","time":1711.120184123,"data":"  ],\n"}
+,{"stream_name":"stdout","time":1711.120188751,"data":"  \"oof_path\": \"outputs/stacks/20260508_045206_logistic/stack_oof.npy\",\n"}
+,{"stream_name":"stdout","time":1711.120210057,"data":"  \"test_path\": \"outputs/stacks/20260508_045206_logistic/stack_test.npy\",\n"}
+,{"stream_name":"stdout","time":1711.120216649,"data":"  \"submission_path\": \"outputs/stacks/20260508_045206_logistic/stack_submission.csv\"\n"}
+,{"stream_name":"stdout","time":1711.120223497,"data":"}\n"}
+,{"stream_name":"stdout","time":1711.394091317,"data":"+ /usr/bin/python3 /kaggle/working/campaign_project/campaign.py --config /kaggle/working/campaign_project/campaign_config.yaml report\n"}
+,{"stream_name":"stdout","time":1712.931585196,"data":"Wrote outputs/reports/latest_report.md and outputs/latest_report.md\n"}
+,{"stream_name":"stdout","time":1716.628555,"data":"Wrote /kaggle/working/artifacts.zip\n"}
+,{"stream_name":"stderr","time":1719.206797652,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1719.20686452,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1719.507917158,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1719.507979115,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1720.347042706,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1721.431410233,"data":"[NbConvertApp] Writing 312475 bytes to __results__.html\n"}
+]

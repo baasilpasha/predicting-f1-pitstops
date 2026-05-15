@@ -1,0 +1,144 @@
+project:
+  competition: playground-series-s6e5
+  target: PitNextLap
+  id_col: id
+  metric: roc_auc
+  seed: 42
+
+paths:
+  data_dir: /kaggle/input/competitions/playground-series-s6e5
+  train_csv: /kaggle/input/competitions/playground-series-s6e5/train.csv
+  test_csv: /kaggle/input/competitions/playground-series-s6e5/test.csv
+  sample_submission_csv: /kaggle/input/competitions/playground-series-s6e5/sample_submission.csv
+  original_csv: /kaggle/input/f1-strategy-dataset-pit-stop-prediction/f1_strategy_dataset_v4.csv
+  outputs_dir: outputs
+  registry_dir: outputs/registry
+  reports_dir: outputs/reports
+
+audit:
+  forbidden_columns:
+    - Normalized_TyreLife
+  expected_train_rows: 439140
+  expected_test_rows: 188165
+  require_original_if_available: true
+
+validation:
+  n_splits: 3
+  strategy: stratified_kfold
+  shuffle: true
+
+smoke:
+  enabled: true
+  train_rows: 8000
+  test_rows: 3000
+  original_rows: 3000
+  n_splits: 2
+  iterations:
+    catboost: 30
+    lightgbm: 30
+    xgboost: 30
+
+training:
+  device: kaggle_gpu
+  use_gpu: true
+  require_gpu: true
+  allow_cpu_fallback: false
+  include_original: true
+  save_feature_list: true
+  seeds: [6060, 7070, 8080, 9091]
+
+experiments:
+  - name: gpu_xgb_public_depth8_seed6060
+    model: xgboost
+    feature_set: public_recipe
+    seed: 6060
+    enabled: true
+    params:
+      n_estimators: 1600
+      learning_rate: 0.025
+      max_depth: 8
+      min_child_weight: 4
+      subsample: 0.88
+      colsample_bytree: 0.84
+      reg_lambda: 4.0
+      reg_alpha: 0.05
+  - name: gpu_xgb_public_depth9_seed7070
+    model: xgboost
+    feature_set: public_recipe
+    seed: 7070
+    enabled: true
+    params:
+      n_estimators: 1300
+      learning_rate: 0.028
+      max_depth: 9
+      min_child_weight: 5
+      subsample: 0.84
+      colsample_bytree: 0.82
+      reg_lambda: 5.5
+      reg_alpha: 0.10
+  - name: gpu_cat_public_long_seed8080
+    model: catboost
+    feature_set: public_recipe
+    seed: 8080
+    enabled: true
+    params:
+      iterations: 8140
+      learning_rate: 0.018
+      depth: 8
+      l2_leaf_reg: 8.5
+      random_strength: 0.65
+      bootstrap_type: Bayesian
+      bagging_temperature: 0.45
+      auto_class_weights: Balanced
+      od_wait: 500
+  - name: gpu_cat_public_reg_seed9091
+    model: catboost
+    feature_set: public_recipe
+    seed: 9091
+    enabled: true
+    params:
+      iterations: 6200
+      learning_rate: 0.019
+      depth: 8
+      l2_leaf_reg: 13.5
+      random_strength: 1.10
+      bootstrap_type: Bayesian
+      bagging_temperature: 0.70
+      auto_class_weights: Balanced
+      od_wait: 500
+
+blend:
+  method: coordinate
+  min_auc_to_register: 0.0
+  include_patterns:
+    - outputs/**/oof*.npy
+    - outputs/oof_*.npy
+
+stack:
+  enabled: true
+  model: logistic
+  n_splits: 5
+
+kaggle:
+  username: baasilatron
+  kernel_slug: f1-pit-stop-campaign-worker
+  title: F1 Pit Stop Campaign Worker
+  id: baasilatron/f1-pit-stop-campaign-worker
+  code_file: run_campaign.py
+  language: python
+  kernel_type: script
+  is_private: true
+  enable_gpu: true
+  enable_internet: true
+
+automation:
+  target_auc: 0.96
+  preferred_auc: 0.97
+  max_rounds: 10
+  patience_rounds: 3
+  poll_seconds: 1800
+  kaggle_bin: .venv/bin/kaggle
+  pull_root: outputs/kaggle_pulls
+  ingest_root: outputs/kaggle_ingested
+  require_smoke_before_push: true
+  auto_submit: false

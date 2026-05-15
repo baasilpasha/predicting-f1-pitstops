@@ -1,0 +1,24 @@
+{
+  "name": "smoke_cb_combined_seed_42",
+  "model": "catboost",
+  "feature_set": "combined",
+  "auc": 0.9170764767451498,
+  "fold_scores": [
+    0.9129970123099634,
+    0.9218065714617438
+  ],
+  "params": {
+    "iterations": 30,
+    "learning_rate": 0.02,
+    "depth": 8,
+    "l2_leaf_reg": 9.0,
+    "auto_class_weights": "Balanced",
+    "verbose": false,
+    "od_wait": 10
+  },
+  "rows": {
+    "train": 8000,
+    "test": 3000,
+    "original": 3000
+  }
+}

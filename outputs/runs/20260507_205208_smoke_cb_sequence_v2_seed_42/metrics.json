@@ -1,0 +1,25 @@
+{
+  "name": "smoke_cb_sequence_v2_seed_42",
+  "model": "catboost",
+  "feature_set": "sequence_v2",
+  "auc": 0.8910638402399762,
+  "fold_scores": [
+    0.8828608591725795,
+    0.9025455706490191
+  ],
+  "params": {
+    "iterations": 30,
+    "learning_rate": 0.026,
+    "depth": 9,
+    "l2_leaf_reg": 11.0,
+    "bootstrap_type": "Bernoulli",
+    "subsample": 0.84,
+    "verbose": false,
+    "od_wait": 10
+  },
+  "rows": {
+    "train": 8000,
+    "test": 3000,
+    "original": 3000
+  }
+}

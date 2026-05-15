@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "issues": [],
+  "train_rows": 439140,
+  "test_rows": 188165,
+  "original_rows": 101371,
+  "original_columns": [
+    "Driver",
+    "LapNumber",
+    "Compound",
+    "Stint",
+    "TyreLife",
+    "Position",
+    "LapTime (s)",
+    "Race",
+    "Year",
+    "LapTime_Delta",
+    "Cumulative_Degradation",
+    "PitStop",
+    "PitNextLap",
+    "RaceProgress",
+    "Position_Change"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "experiment": {
+    "name": "cb_combined_seed_42",
+    "model": "catboost",
+    "feature_set": "combined",
+    "seed": 42,
+    "enabled": true,
+    "params": {
+      "iterations": 5000,
+      "learning_rate": 0.02,
+      "depth": 8,
+      "l2_leaf_reg": 9.0,
+      "auto_class_weights": "Balanced"
+    }
+  },
+  "error": "catboost/cuda/cuda_lib/cuda_manager.cpp:201: Condition violated: `State == nullptr'"
+}

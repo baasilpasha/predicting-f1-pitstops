@@ -1,0 +1,48 @@
+{
+  "experiment": {
+    "name": "gpu_cat_public_sqrtbalanced_seed31415",
+    "model": "catboost",
+    "feature_set": "public_recipe",
+    "seed": 31415,
+    "enabled": true,
+    "params": {
+      "iterations": 6200,
+      "learning_rate": 0.02,
+      "depth": 8,
+      "l2_leaf_reg": 9.0,
+      "random_strength": 0.75,
+      "bootstrap_type": "Bayesian",
+      "bagging_temperature": 0.5,
+      "auto_class_weights": "SqrtBalanced",
+      "od_wait": 500
+    }
+  },
+  "project": {
+    "competition": "playground-series-s6e5",
+    "target": "PitNextLap",
+    "id_col": "id",
+    "metric": "roc_auc",
+    "seed": 42
+  },
+  "training": {
+    "device": "kaggle_gpu",
+    "use_gpu": true,
+    "require_gpu": true,
+    "allow_cpu_fallback": false,
+    "include_original": true,
+    "save_feature_list": true,
+    "seeds": [
+      8888,
+      9999,
+      42424,
+      31415
+    ]
+  },
+  "validation": {
+    "n_splits": 3,
+    "strategy": "stratified_kfold",
+    "shuffle": true
+  },
+  "smoke": false,
+  "config_path": "/kaggle/working/campaign_project/campaign_config.yaml"
+}

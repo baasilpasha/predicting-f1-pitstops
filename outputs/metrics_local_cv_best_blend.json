@@ -1,0 +1,22 @@
+{
+  "model_scores": {
+    "cat_public_recipe_with_original": 0.9525431333151807,
+    "cat_v2_interactions_stats": 0.9504211593048498,
+    "cat_depth8_lr035": 0.9486393686211088,
+    "cat_depth9_lr028": 0.9488686889453097,
+    "lgb_fast_64": 0.9432558000975958,
+    "lgb_fast_96": 0.9438241465782513,
+    "lgb_fast_128": 0.9446390452887469
+  },
+  "blend_auc": 0.9526905922460551,
+  "weights": {
+    "cat_public_recipe_with_original": 0.831500180050414,
+    "cat_v2_interactions_stats": 0.1484998199495859,
+    "cat_depth8_lr035": 0.0,
+    "cat_depth9_lr028": 0.02,
+    "lgb_fast_64": 0.0,
+    "lgb_fast_96": 0.0,
+    "lgb_fast_128": 0.0
+  },
+  "submission_file": "outputs/submission_local_cv_best_blend.csv"
+}

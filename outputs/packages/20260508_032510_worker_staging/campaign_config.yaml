@@ -1,0 +1,129 @@
+project:
+  competition: playground-series-s6e5
+  target: PitNextLap
+  id_col: id
+  metric: roc_auc
+  seed: 314
+
+paths:
+  data_dir: /kaggle/input/competitions/playground-series-s6e5
+  train_csv: /kaggle/input/competitions/playground-series-s6e5/train.csv
+  test_csv: /kaggle/input/competitions/playground-series-s6e5/test.csv
+  sample_submission_csv: /kaggle/input/competitions/playground-series-s6e5/sample_submission.csv
+  original_csv: /kaggle/input/f1-strategy-dataset-pit-stop-prediction/f1_strategy_dataset_v4.csv
+  outputs_dir: outputs
+  registry_dir: outputs/registry
+  reports_dir: outputs/reports
+
+audit:
+  forbidden_columns:
+    - Normalized_TyreLife
+  expected_train_rows: 439140
+  expected_test_rows: 188165
+  require_original_if_available: true
+
+validation:
+  n_splits: 3
+  strategy: stratified_kfold
+  shuffle: true
+
+smoke:
+  enabled: true
+  train_rows: 8000
+  test_rows: 3000
+  original_rows: 3000
+  n_splits: 2
+  iterations:
+    catboost: 30
+    lightgbm: 30
+    xgboost: 30
+
+training:
+  device: kaggle_exp
+  use_gpu: true
+  require_gpu: false
+  allow_cpu_fallback: true
+  include_original: true
+  save_feature_list: true
+  seeds: [314, 2718, 1618]
+
+experiments:
+  - name: exp_xgb_public_depth5_seed314
+    model: xgboost
+    feature_set: public_recipe
+    seed: 314
+    enabled: true
+    params:
+      n_estimators: 950
+      learning_rate: 0.045
+      max_depth: 5
+      min_child_weight: 8
+      subsample: 0.82
+      colsample_bytree: 0.72
+      reg_lambda: 8.0
+      reg_alpha: 0.2
+  - name: exp_xgb_sequence_depth6_seed2718
+    model: xgboost
+    feature_set: sequence_v2
+    seed: 2718
+    enabled: true
+    params:
+      n_estimators: 900
+      learning_rate: 0.04
+      max_depth: 6
+      min_child_weight: 10
+      subsample: 0.86
+      colsample_bytree: 0.76
+      reg_lambda: 10.0
+      reg_alpha: 0.5
+  - name: exp_lgbm_public_leaf96_seed1618
+    model: lightgbm
+    feature_set: public_recipe
+    seed: 1618
+    enabled: true
+    params:
+      n_estimators: 950
+      learning_rate: 0.04
+      num_leaves: 96
+      max_depth: -1
+      min_child_samples: 120
+      subsample: 0.86
+      colsample_bytree: 0.78
+      reg_lambda: 8.0
+      reg_alpha: 0.2
+
+blend:
+  method: coordinate
+  min_auc_to_register: 0.0
+  include_patterns:
+    - outputs/**/oof*.npy
+    - outputs/oof_*.npy
+
+stack:
+  enabled: true
+  model: logistic
+  n_splits: 5
+
+kaggle:
+  username: baasilatron
+  kernel_slug: f1-pit-stop-campaign-worker-exp
+  title: F1 Pit Stop Campaign Worker Exp
+  id: baasilatron/f1-pit-stop-campaign-worker-exp
+  code_file: run_campaign.py
+  language: python
+  kernel_type: script
+  is_private: true
+  enable_gpu: true
+  enable_internet: true
+
+automation:
+  target_auc: 0.96
+  preferred_auc: 0.97
+  max_rounds: 10
+  patience_rounds: 3
+  poll_seconds: 1800
+  kaggle_bin: .venv/bin/kaggle
+  pull_root: outputs/kaggle_pulls_exp
+  ingest_root: outputs/kaggle_ingested
+  require_smoke_before_push: true
+  auto_submit: false
